@@ -1,6 +1,6 @@
 # CodeClone Analyzer
 
-A lightweight Java source code clone detection tool. Phases 1–3 provide Java syntax parsing, source-positioned token extraction, configurable lexical token normalization, independent pairwise token metrics, and lightweight AST-like structural frequency metrics.
+A lightweight Java source code clone detection tool. Phases 1–4 provide Java syntax parsing, source-positioned token extraction, configurable lexical token normalization, pairwise token and AST-like structural metrics, and exact local contiguous token clone detection.
 
 ## Implemented Features
 
@@ -13,6 +13,7 @@ A lightweight Java source code clone detection tool. Phases 1–3 provide Java s
 - Pairwise Java source comparison
 - AST-like node-type frequency cosine similarity
 - AST-like parent-child edge frequency cosine similarity
+- Exact maximal contiguous token clone detection with source regions and coverage
 
 ## Example
 
@@ -38,9 +39,19 @@ structure = compare_java_ast("class A {}", "class B {}")
 print(structure.node_cosine_similarity, structure.edge_cosine_similarity)
 ```
 
+Local clone detection defaults to generic identifier normalization:
+
+```python
+from codeclone.clone_detector import detect_java_clones, extract_source_fragment
+
+result = detect_java_clones("class A { void f(){ work(); } }", "class B { void g(){ work(); } }", min_tokens=3)
+for match in result.matches:
+    print(match.matched_tokens, extract_source_fragment("class A { void f(){ work(); } }", match.region_a))
+print(result.coverage_a, result.coverage_b)
+```
+
 ## Planned Features
 
-- Local clone detection
 - Batch comparison
 - CLI and Web interfaces
 
@@ -65,5 +76,5 @@ print(structure.node_cosine_similarity, structure.edge_cosine_similarity)
 
 ## Development Status
 
-Phase 3: Parsing, tokenization, pairwise token similarity, and lightweight AST-like structural similarity.
-Tree edit distance, semantic analysis, and clone detection workflows are not implemented yet.
+Phase 4: Parsing, tokenization, pairwise token and AST-like structural similarity, and exact local contiguous clone detection.
+Approximate local alignment, Winnowing, AST subtree matching, batch comparison, and semantic analysis are not implemented.

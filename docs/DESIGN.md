@@ -1,8 +1,8 @@
-# Phase 1, Phase 2, and Phase 3 Design
+# Phase 1, Phase 2, Phase 3, and Phase 4 Design
 
 ## Architecture
 
-`parser.py` parses UTF-8 encoded Java source with the installed Tree-sitter Java grammar. Tree-sitter produces a concrete syntax tree (CST), including punctuation and literal internals; it is not a semantic compiler AST. `tokenizer.py` walks that CST, skipping comments and collecting significant leaves. `normalization.py` maps each token to one comparison string without changing its source token. `similarity.py` implements exact LCS and token n-gram cosine metrics. `analyzer.py` composes the token pipeline with both independent pairwise metrics. `ast_analyzer.py` projects the CST into a small AST-like structural frequency model. No analyzed source is executed or compiled.
+`parser.py` parses UTF-8 encoded Java source with the installed Tree-sitter Java grammar. Tree-sitter produces a concrete syntax tree (CST), including punctuation and literal internals; it is not a semantic compiler AST. `tokenizer.py` walks that CST, skipping comments and collecting significant leaves. `normalization.py` maps each token to one comparison string without changing its source token. `similarity.py` implements exact LCS and token n-gram cosine metrics. `analyzer.py` composes the token pipeline with both independent pairwise metrics. `ast_analyzer.py` projects the CST into a small AST-like structural frequency model. `clone_detector.py` detects exact maximal contiguous local matches and maps them back to source regions. No analyzed source is executed or compiled.
 
 ## Public interfaces
 
@@ -19,6 +19,9 @@
 - `ast_node_counts(tree: Tree) -> Counter[str]`
 - `ast_edge_counts(tree: Tree) -> Counter[tuple[str, str, str]]`
 - `compare_java_ast(source_a: str, source_b: str) -> ASTSimilarityResult`
+- `find_token_matches(a: Sequence[str], b: Sequence[str], min_tokens: int = 15) -> list[TokenMatch]`
+- `detect_java_clones(source_a, source_b, config=None, min_tokens=15) -> CloneDetectionResult`
+- `extract_source_fragment(source: str, region: SourceRegion) -> str`
 
 ## Tokens and positions
 
@@ -53,3 +56,15 @@ Node features are counts of projected labels. Edge features are counts of direct
 Both feature families use count-vector cosine: `dot(a,b) / (||a|| * ||b||)`. Empty/empty scores 1; exactly one empty vector scores 0; identical nonempty vectors score 1. The shared cosine implementation is O(Ua + Ub) time and O(1) extra space beyond counters, where `Ua` and `Ub` are distinct feature counts. Projection visits each CST node and parent-child relation once, so it takes O(N + E) time and O(V + F) feature storage for V visited nodes, E child relations, and F distinct features. `compare_java_ast` parses each source once and constructs both feature counters in one traversal per tree.
 
 Frequency vectors can collide: different syntax trees may have the same node counts, and node counts can match while edge counts differ. These metrics do not establish semantic equivalence or plagiarism. They do not perform tree edit distance, control-flow or data-flow analysis, scope resolution, local clone matching, or batch analysis.
+
+## Phase 4 local contiguous clone detection
+
+`find_token_matches` finds exact contiguous token matches. This differs from LCS subsequence similarity: LCS can skip intervening tokens, while each local clone here is one uninterrupted range. The DP recurrence is `D[i,j] = D[i-1,j-1] + 1` when the current tokens are equal and `0` otherwise. Two rolling rows give O(mn) time and O(min(m,n)) auxiliary memory (plus output storage). The positive `min_tokens` threshold is inclusive.
+
+A match is maximal when it cannot be extended one equal token to the left or right simultaneously in both sequences. Shorter contained matches are omitted, but distinct repeated occurrences are retained. Results sort by descending length, then ascending start index in A and B. Repetitive inputs can produce a large number of maximal occurrence pairs, so output size can be large even though DP memory stays bounded.
+
+`detect_java_clones` tokenizes each source once and normalizes each token stream independently. Its default is `GENERIC` identifiers with literal normalization disabled; callers may pass any existing `NormalizationConfig`. Whole-file `CONSISTENT` normalization is not invariant to arbitrary insertions before a region: earlier distinct identifiers can change placeholder numbering. `GENERIC` normalization can increase false positives by treating unrelated names alike. Neither mode performs scope-aware resolution.
+
+Each match maps its zero-based half-open token range through the first and last original `Token` objects. Byte ranges are half-open UTF-8 offsets; lines are one-based; columns are zero-based UTF-8 byte offsets; end positions are exclusive. `extract_source_fragment` slices the original UTF-8 bytes and decodes the span, retaining original whitespace and comments between the matched endpoint tokens.
+
+Coverage is the union length of all reported half-open token intervals in each source divided by that source's token count. Overlaps are counted once; empty sources have coverage 0.0. The full returned match set contributes to coverage; the detector does not truncate results. Exact matching of normalized token text is a lexical signal only. It does not establish semantic equivalence or plagiarism and does not implement approximate local alignment, Winnowing, AST subtree matching, or batch analysis.
