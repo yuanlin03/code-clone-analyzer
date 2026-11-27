@@ -1,12 +1,16 @@
 # CodeClone Analyzer
 
-A lightweight Java source code clone detection tool
-based on token sequences and abstract syntax trees.
+A lightweight Java source code clone detection tool. Phase 1 provides Java syntax parsing, source-positioned token extraction, and configurable lexical token normalization.
+
+## Implemented Features
+
+- Java syntax parsing with Tree-sitter Java
+- Token extraction with UTF-8 byte positions
+- Raw, generic, and consistent identifier normalization
+- Optional literal category normalization
 
 ## Planned Features
 
-- Java source code parsing
-- Token extraction and normalization
 - Token-based similarity analysis
 - AST-based structural similarity
 - Local clone detection
@@ -34,5 +38,5 @@ based on token sequences and abstract syntax trees.
 
 ## Development Status
 
-Phase 0: Environment setup.
-Analysis features are not implemented yet.
+Phase 1: Parsing, tokenization, and normalization.
+Similarity and clone analysis features are not implemented yet.
