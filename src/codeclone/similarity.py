@@ -2,7 +2,21 @@
 
 from collections import Counter
 from math import sqrt
-from typing import Sequence
+from typing import Hashable, Mapping, Sequence
+
+
+def cosine_similarity_counts(a: Mapping[Hashable, int], b: Mapping[Hashable, int]) -> float:
+    """Cosine similarity for generic nonnegative integer feature counters."""
+    if not a and not b:
+        return 1.0
+    if not a or not b:
+        return 0.0
+    if a == b:
+        return 1.0
+    dot = sum(count * b.get(feature, 0) for feature, count in a.items())
+    norm_a = sqrt(sum(count * count for count in a.values()))
+    norm_b = sqrt(sum(count * count for count in b.values()))
+    return min(1.0, max(0.0, dot / (norm_a * norm_b)))
 
 
 def lcs_length(a: Sequence[str], b: Sequence[str]) -> int:
@@ -61,13 +75,4 @@ def ngram_cosine_similarity(a: Sequence[str], b: Sequence[str], n: int = 3) -> f
     counts_b = ngram_counts(b, n)
     if not counts_a and not counts_b:
         return 1.0 if a == b else 0.0
-    if not counts_a or not counts_b:
-        return 0.0
-    if counts_a == counts_b:
-        return 1.0
-    dot = sum(count * counts_b.get(feature, 0) for feature, count in counts_a.items())
-    norm_a = sqrt(sum(count * count for count in counts_a.values()))
-    norm_b = sqrt(sum(count * count for count in counts_b.values()))
-    # Floating-point rounding can move exact identical-vector results a few
-    # ulps outside the mathematical [0, 1] range.
-    return min(1.0, max(0.0, dot / (norm_a * norm_b)))
+    return cosine_similarity_counts(counts_a, counts_b)

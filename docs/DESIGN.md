@@ -1,8 +1,8 @@
-# Phase 1 and Phase 2 Design
+# Phase 1, Phase 2, and Phase 3 Design
 
 ## Architecture
 
-`parser.py` parses UTF-8 encoded Java source with the installed Tree-sitter Java grammar. `tokenizer.py` walks that syntax tree, skipping comment subtrees and collecting significant leaves; complete string, character, and numeric literal nodes are atomic. `normalization.py` maps each token to one comparison string without changing its source token. `similarity.py` implements exact LCS and token n-gram cosine metrics. `analyzer.py` composes the Phase 1 token pipeline with both independent pairwise metrics. No analyzed source is executed or compiled.
+`parser.py` parses UTF-8 encoded Java source with the installed Tree-sitter Java grammar. Tree-sitter produces a concrete syntax tree (CST), including punctuation and literal internals; it is not a semantic compiler AST. `tokenizer.py` walks that CST, skipping comments and collecting significant leaves. `normalization.py` maps each token to one comparison string without changing its source token. `similarity.py` implements exact LCS and token n-gram cosine metrics. `analyzer.py` composes the token pipeline with both independent pairwise metrics. `ast_analyzer.py` projects the CST into a small AST-like structural frequency model. No analyzed source is executed or compiled.
 
 ## Public interfaces
 
@@ -16,6 +16,9 @@
 - `ngram_counts(tokens: Sequence[str], n: int = 3) -> Counter[tuple[str, ...]]`
 - `ngram_cosine_similarity(a: Sequence[str], b: Sequence[str], n: int = 3) -> float`
 - `compare_java_sources(source_a, source_b, config, ngram_size=3) -> TokenSimilarityResult`
+- `ast_node_counts(tree: Tree) -> Counter[str]`
+- `ast_edge_counts(tree: Tree) -> Counter[tuple[str, str, str]]`
+- `compare_java_ast(source_a: str, source_b: str) -> ASTSimilarityResult`
 
 ## Tokens and positions
 
@@ -38,3 +41,15 @@ LCS uses exact dynamic programming. For sequences of lengths `m` and `k`, it tak
 N-gram extraction counts overlapping contiguous windows of size `n` in a `Counter` keyed by tuples, avoiding ambiguous token concatenation. Nonpositive `n` raises `ValueError`; sequences shorter than `n` produce no features. Cosine similarity treats counts as feature weights and computes `dot(a,b) / (||a|| * ||b||)`. Counting costs O(L) time and feature storage for O(L) windows; cosine is linear in the distinct feature counts. Both original sequences empty score 1; exactly one empty scores 0. If both sequences are nonempty but have no features, equal sequences score 1 and unequal sequences score 0 (a short-sequence fallback, not ordinary cosine); if only one feature vector is empty, the score is 0.
 
 `compare_java_sources` tokenizes each input once, normalizes each independently, and returns both metric values and token counts in immutable `TokenSimilarityResult`. It computes the LCS length once for both the length and normalized score. The metrics are reported independently and do not imply plagiarism or semantic equivalence. Results remain sensitive to tokenization and normalization choices; no AST structure, scope resolution, local clone regions, or batch-level analysis is included.
+
+## Phase 3 AST-like structural projection
+
+`ast_analyzer.py` derives a deterministic projection from the Java CST. It retains all named syntactic nodes, except comment nodes and string fragment internals. Identifier nodes are retained under their grammar categories (`identifier`, `type_identifier`), with no spelling. String, character, integer, floating-point, boolean, and null literals are retained as category labels without values; each literal node is atomic, so its children are not visited. Other named constructs, including declarations, expressions, statements, and types, retain their Tree-sitter node type.
+
+Anonymous leaves are retained only for meaningful operators: arithmetic (`+ - * / %`), relational/equality (`< > <= >= == !=`), logical/bitwise (`&& || ! ~ & | ^`), shifts (`<< >> >>>`), assignment and compound assignment, increment/decrement, and conditional `?`. Their node labels are `operator:<spelling>`. Braces, brackets, parentheses, commas, semicolons, dots, colons, and other anonymous punctuation are excluded. Whitespace is not represented in the CST features. Comments are skipped completely.
+
+Node features are counts of projected labels. Edge features are counts of direct original CST parent-child pairs where both endpoints are retained, represented as `(parent_label, field_role, child_label)`. The role uses Tree-sitter's child field name or the empty string when none exists. Excluded nodes are never bridged: no artificial edge is created across an excluded node. Operators with a grammar field, such as `binary_expression.operator`, have that role; other retained operator leaves use the empty role. This projection is intentionally syntactic and frequency-based, not a compiler semantic AST.
+
+Both feature families use count-vector cosine: `dot(a,b) / (||a|| * ||b||)`. Empty/empty scores 1; exactly one empty vector scores 0; identical nonempty vectors score 1. The shared cosine implementation is O(Ua + Ub) time and O(1) extra space beyond counters, where `Ua` and `Ub` are distinct feature counts. Projection visits each CST node and parent-child relation once, so it takes O(N + E) time and O(V + F) feature storage for V visited nodes, E child relations, and F distinct features. `compare_java_ast` parses each source once and constructs both feature counters in one traversal per tree.
+
+Frequency vectors can collide: different syntax trees may have the same node counts, and node counts can match while edge counts differ. These metrics do not establish semantic equivalence or plagiarism. They do not perform tree edit distance, control-flow or data-flow analysis, scope resolution, local clone matching, or batch analysis.

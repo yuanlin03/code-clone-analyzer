@@ -1,6 +1,6 @@
 # CodeClone Analyzer
 
-A lightweight Java source code clone detection tool. Phases 1 and 2 provide Java syntax parsing, source-positioned token extraction, configurable lexical token normalization, and independent pairwise token similarity metrics.
+A lightweight Java source code clone detection tool. Phases 1–3 provide Java syntax parsing, source-positioned token extraction, configurable lexical token normalization, independent pairwise token metrics, and lightweight AST-like structural frequency metrics.
 
 ## Implemented Features
 
@@ -11,6 +11,8 @@ A lightweight Java source code clone detection tool. Phases 1 and 2 provide Java
 - Exact LCS token similarity
 - Token n-gram cosine similarity
 - Pairwise Java source comparison
+- AST-like node-type frequency cosine similarity
+- AST-like parent-child edge frequency cosine similarity
 
 ## Example
 
@@ -27,9 +29,17 @@ result = compare_java_sources(
 print(result.lcs_similarity, result.ngram_cosine_similarity)
 ```
 
+AST comparison reports independent node and edge scores:
+
+```python
+from codeclone.ast_analyzer import compare_java_ast
+
+structure = compare_java_ast("class A {}", "class B {}")
+print(structure.node_cosine_similarity, structure.edge_cosine_similarity)
+```
+
 ## Planned Features
 
-- AST-based structural similarity
 - Local clone detection
 - Batch comparison
 - CLI and Web interfaces
@@ -55,5 +65,5 @@ print(result.lcs_similarity, result.ngram_cosine_similarity)
 
 ## Development Status
 
-Phase 2: Parsing, tokenization, normalization, and pairwise token similarity.
-AST comparison and clone detection workflows are not implemented yet.
+Phase 3: Parsing, tokenization, pairwise token similarity, and lightweight AST-like structural similarity.
+Tree edit distance, semantic analysis, and clone detection workflows are not implemented yet.
