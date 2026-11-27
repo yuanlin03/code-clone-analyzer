@@ -1,8 +1,8 @@
-# Phase 1, Phase 2, Phase 3, and Phase 4 Design
+# Phase 1 through Phase 5 Design
 
 ## Architecture
 
-`parser.py` parses UTF-8 encoded Java source with the installed Tree-sitter Java grammar. Tree-sitter produces a concrete syntax tree (CST), including punctuation and literal internals; it is not a semantic compiler AST. `tokenizer.py` walks that CST, skipping comments and collecting significant leaves. `normalization.py` maps each token to one comparison string without changing its source token. `similarity.py` implements exact LCS and token n-gram cosine metrics. `analyzer.py` composes the token pipeline with both independent pairwise metrics. `ast_analyzer.py` projects the CST into a small AST-like structural frequency model. `clone_detector.py` detects exact maximal contiguous local matches and maps them back to source regions. No analyzed source is executed or compiled.
+`parser.py` parses UTF-8 encoded Java source with the installed Tree-sitter Java grammar. Tree-sitter produces a concrete syntax tree (CST), including punctuation and literal internals; it is not a semantic compiler AST. `tokenizer.py` walks that CST, skipping comments and collecting significant leaves. `normalization.py` maps each token to one comparison string without changing its source token. `similarity.py` implements exact LCS and token n-gram cosine metrics. `analyzer.py` retains the original pairwise token API. `ast_analyzer.py` projects the CST into an AST-like structural frequency model. `clone_detector.py` finds exact maximal contiguous local matches and maps them to source regions. `analysis.py` prepares each source once and integrates the existing algorithms. `batch_analyzer.py` discovers files deterministically and compares unordered pairs. `cli.py` exposes pairwise and batch workflows. No analyzed source is executed or compiled.
 
 ## Public interfaces
 
@@ -22,6 +22,10 @@
 - `find_token_matches(a: Sequence[str], b: Sequence[str], min_tokens: int = 15) -> list[TokenMatch]`
 - `detect_java_clones(source_a, source_b, config=None, min_tokens=15) -> CloneDetectionResult`
 - `extract_source_fragment(source: str, region: SourceRegion) -> str`
+- `prepare_java_source(source: str, config: AnalysisConfig | None = None) -> PreparedJavaSource`
+- `compare_prepared_sources(a: PreparedJavaSource, b: PreparedJavaSource) -> PairAnalysisResult`
+- `analyze_java_sources(source_a: str, source_b: str, config: AnalysisConfig | None = None) -> PairAnalysisResult`
+- `analyze_directory(directory, config=None, screen=False, screen_threshold=0.30, min_tokens=None, sort_by=...) -> BatchAnalysisResult`
 
 ## Tokens and positions
 
@@ -68,3 +72,17 @@ A match is maximal when it cannot be extended one equal token to the left or rig
 Each match maps its zero-based half-open token range through the first and last original `Token` objects. Byte ranges are half-open UTF-8 offsets; lines are one-based; columns are zero-based UTF-8 byte offsets; end positions are exclusive. `extract_source_fragment` slices the original UTF-8 bytes and decodes the span, retaining original whitespace and comments between the matched endpoint tokens.
 
 Coverage is the union length of all reported half-open token intervals in each source divided by that source's token count. Overlaps are counted once; empty sources have coverage 0.0. The full returned match set contributes to coverage; the detector does not truncate results. Exact matching of normalized token text is a lexical signal only. It does not establish semantic equivalence or plagiarism and does not implement approximate local alignment, Winnowing, AST subtree matching, or batch analysis.
+
+## Phase 5 unified and batch analysis
+
+`AnalysisConfig` contains the existing `NormalizationConfig`, n-gram size (3), minimum clone length (15), and `ResourceLimits`. Its default normalization is GENERIC identifiers with literal normalization disabled; standalone API defaults remain unchanged. `prepare_java_source` checks UTF-8 byte size, parses once, tokenizes from that tree, checks token count, normalizes once, and computes node and edge counters in one AST projection traversal. Its frozen prepared value retains original source, tokens, normalized tokens, and immutable feature-count tuples. `compare_prepared_sources` requires equal configurations and reuses all prepared data for LCS, n-gram, structural cosine, local matches, source mapping, and coverage. It checks the pair DP budget before either quadratic calculation.
+
+`ResourceLimits` defaults are 1,048,576 source bytes per file, 5,000 tokens per file, 50 batch files, 4,000,000 DP cells per pair, and 10,000 matches per pair. These are engineering safeguards, not tuned values. The DP budget counts both `token_count_a * token_count_b` computations (LCS and local matching). Source byte and token limits are checked during preparation. The match limit is enforced as maximal matches are generated; exceeding a limit raises `ResourceLimitError`, and no partial matches or coverage are returned. Existing standalone APIs stay unlimited by default; `find_token_matches` accepts an optional explicit match limit.
+
+Batch discovery recursively finds `.java` files in deterministic relative-path order. Directory symlinks are not traversed; file symlinks are diagnosed and excluded, and resolved paths must remain under the requested root. Files are decoded as strict UTF-8 with newline translation disabled to preserve CRLF byte positions. Invalid, unreadable, oversized, empty/comment-only, and below-threshold files receive explicit diagnostics. Only sources with at least `min_tokens` tokens are eligible. Every unordered eligible pair appears once, with no self-comparisons. Exhaustive mode is the default. Screening mode computes n-gram cosine first and performs full analysis at scores greater than or equal to the threshold (default 0.30); unavailable screened metrics remain null. Screening can miss local clones.
+
+Pair statuses are `analyzed`, `screened_out`, `resource_limit`, or `analysis_error`; statistics partition the eligible pair total into those statuses. Analyzed pairs sort by the selected metric (default n-gram cosine descending), then relative paths; remaining statuses follow by relative path. No score is classified as plagiarism.
+
+The CLI is `python -m codeclone compare FILE_A FILE_B` or `python -m codeclone batch DIRECTORY`. It supports normalization, literal handling, n-gram and minimum sizes, resource limits, screening, sorting, and `--output PATH`. JSON schema version 1 has top-level `schema_version` and `kind`, numeric metric fields, and null for unavailable metrics; non-finite values are rejected. Pairwise output paths resolving to either input are refused. Exit codes are 0 success, 2 argparse usage error, 3 input/configuration/syntax error, and 4 a pairwise resource-limit error. Batch file and pair failures are returned as explicit records.
+
+The examples directory is a small reproducible demonstration set, not a dataset for estimating real-world accuracy. Phase 5 does not include the Streamlit UI, approximate local alignment, Winnowing, AST subtree matching, or semantic analysis.

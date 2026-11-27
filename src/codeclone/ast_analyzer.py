@@ -84,6 +84,11 @@ def ast_edge_counts(tree: Tree) -> Counter[tuple[str, str, str]]:
     return _project(tree)[1]
 
 
+def ast_feature_counts(tree: Tree) -> tuple[Counter[str], Counter[tuple[str, str, str]]]:
+    """Return node and edge counters from one projection traversal."""
+    return _project(tree)
+
+
 @dataclass(frozen=True, slots=True)
 class ASTSimilarityResult:
     """Independent node-frequency and direct-edge-frequency cosine scores."""

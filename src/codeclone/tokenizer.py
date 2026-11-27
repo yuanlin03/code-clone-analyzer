@@ -2,6 +2,7 @@
 
 from .models import Token
 from .parser import parse_java
+from tree_sitter import Tree
 
 _LITERALS = {"string_literal", "character_literal", "decimal_integer_literal",
              "hex_integer_literal", "octal_integer_literal", "binary_integer_literal",
@@ -10,10 +11,11 @@ _LITERALS = {"string_literal", "character_literal", "decimal_integer_literal",
 _COMMENTS = {"line_comment", "block_comment"}
 
 
-def tokenize_java(source: str) -> list[Token]:
+def tokenize_java(source: str, *, tree: Tree | None = None) -> list[Token]:
     """Extract significant Java tokens in source order with UTF-8 positions."""
     data = source.encode("utf-8")
-    tree = parse_java(source)
+    if tree is None:
+        tree = parse_java(source)
     # Tree-sitter points are (zero-based row, byte column); adjust line only.
     out: list[Token] = []
 

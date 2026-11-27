@@ -1,6 +1,6 @@
 # CodeClone Analyzer
 
-A lightweight Java source code clone detection tool. Phases 1–4 provide Java syntax parsing, source-positioned token extraction, configurable lexical token normalization, pairwise token and AST-like structural metrics, and exact local contiguous token clone detection.
+A lightweight Java source code clone detection tool. Phases 1–5 provide Java syntax parsing, source-positioned token extraction, configurable lexical normalization, pairwise token and AST-like structural metrics, exact local contiguous clone detection, unified analysis, directory batch comparison, and a command-line interface.
 
 ## Implemented Features
 
@@ -14,6 +14,9 @@ A lightweight Java source code clone detection tool. Phases 1–4 provide Java s
 - AST-like node-type frequency cosine similarity
 - AST-like parent-child edge frequency cosine similarity
 - Exact maximal contiguous token clone detection with source regions and coverage
+- Unified prepared-source analysis reusing parse, token, and AST features
+- Recursive exhaustive or n-gram-screened batch comparison
+- Pairwise and batch command-line interface with versioned JSON export
 
 ## Example
 
@@ -50,10 +53,18 @@ for match in result.matches:
 print(result.coverage_a, result.coverage_b)
 ```
 
+Compare files or a directory from the repository root:
+
+```sh
+python -m codeclone compare examples/original/Calculator.java examples/renamed/CalculatorRenamed.java
+python -m codeclone batch examples --screen --output batch-results.json
+```
+
+The CLI defaults to generic identifiers, no literal normalization, n-gram size 3, and a 15-token clone threshold. Batch analysis is exhaustive unless `--screen` is supplied. Screening uses n-gram cosine and may miss local clones. Resource defaults are 1 MiB per file, 5,000 tokens per file, 50 batch files, 4,000,000 combined DP cells per pair, and 10,000 matches per pair; each can be set with the corresponding `--max-*` option. JSON output uses schema version 1 and null for unavailable metrics.
+
 ## Planned Features
 
-- Batch comparison
-- CLI and Web interfaces
+- Streamlit Web interface
 
 ## Environment
 
@@ -76,5 +87,5 @@ print(result.coverage_a, result.coverage_b)
 
 ## Development Status
 
-Phase 4: Parsing, tokenization, pairwise token and AST-like structural similarity, and exact local contiguous clone detection.
-Approximate local alignment, Winnowing, AST subtree matching, batch comparison, and semantic analysis are not implemented.
+Phase 5: Unified analysis, resource-bounded directory comparison, and CLI.
+The Streamlit Web UI, approximate local alignment, Winnowing, AST subtree matching, and semantic analysis are not implemented.

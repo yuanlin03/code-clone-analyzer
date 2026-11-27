@@ -6,6 +6,7 @@ from typing import Sequence
 from .models import Token
 from .normalization import IdentifierMode, NormalizationConfig, normalize_tokens
 from .tokenizer import tokenize_java
+from .resources import ResourceLimitError
 
 
 @dataclass(frozen=True, slots=True)
@@ -69,6 +70,8 @@ def find_token_matches(
     a: Sequence[str],
     b: Sequence[str],
     min_tokens: int = 15,
+    *,
+    max_matches: int | None = None,
 ) -> list[TokenMatch]:
     """Find every maximal exact contiguous token match of at least ``min_tokens``.
 
@@ -77,6 +80,8 @@ def find_token_matches(
     sequences can yield a large number of distinct maximal occurrence pairs.
     """
     _validate_min_tokens(min_tokens)
+    if max_matches is not None and (isinstance(max_matches, bool) or not isinstance(max_matches, int) or max_matches <= 0):
+        raise ValueError("max_matches must be a positive integer or None")
     m, n = len(a), len(b)
     if not m or not n or m < min_tokens or n < min_tokens:
         return []
@@ -100,6 +105,8 @@ def find_token_matches(
                     extends_left = start_a > 0 and start_b > 0 and a[start_a - 1] == b[start_b - 1]
                     extends_right = end_a < m and end_b < n and a[end_a] == b[end_b]
                     if not extends_left and not extends_right:
+                        if max_matches is not None and len(maximal) >= max_matches:
+                            raise ResourceLimitError(f"max_matches limit exceeded ({max_matches})")
                         maximal.append(TokenMatch(start_a, end_a, start_b, end_b))
         previous = current
 
