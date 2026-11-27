@@ -1,0 +1,25 @@
+[project]
+name = "code-clone-analyzer"
+version = "0.1.0"
+description = "Lightweight Java source code clone detection"
+requires-python = ">=3.12"
+dependencies = [
+    "tree-sitter>=0.25,<0.26",
+    "tree-sitter-java>=0.23,<0.24",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10"]
+web = ["streamlit>=1.40,<2"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra"

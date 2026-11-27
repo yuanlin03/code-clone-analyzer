@@ -1,0 +1,4 @@
+tree-sitter>=0.25,<0.26
+tree-sitter-java>=0.23,<0.24
+pytest>=8,<10
+streamlit>=1.40,<2

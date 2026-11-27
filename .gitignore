@@ -1,0 +1,33 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Test and analysis caches
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# Local configuration
+.env
+.streamlit/secrets.toml
+
+# Generated experiment outputs
+results/
+reports/generated/
+
+# OS files
+.DS_Store
+Thumbs.db
