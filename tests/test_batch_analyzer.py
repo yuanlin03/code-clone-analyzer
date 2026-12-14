@@ -81,6 +81,20 @@ def test_batch_prepares_each_eligible_source_once(tmp_path, monkeypatch):
     assert result.eligible_file_count == len(calls) == 3
 
 
+def test_static_batch_retains_prepared_artifacts_for_detail_reuse(tmp_path):
+    write(tmp_path / "a.java", JAVA)
+    write(tmp_path / "b.java", JAVA.replace("class A", "class B"))
+    config = AnalysisConfig(min_clone_tokens=1, enable_static_analysis=True)
+    result = analyze_directory(tmp_path, config)
+    assert set(result.prepared_sources) == {"a.java", "b.java"}
+    analyzed_pair = next(pair for pair in result.pairs if pair.analysis is not None)
+    static = analyzed_pair.analysis.static_analysis
+    assert static.prepared_a is result.prepared_sources["a.java"].static_analysis
+    assert static.prepared_b is result.prepared_sources["b.java"].static_analysis
+    assert all(entry.semantic is not None for prepared in result.prepared_sources.values()
+               for entry in prepared.static_analysis.methods if entry.eligible_for_matching)
+
+
 def test_resource_limited_files_pairs_and_batch_cap(tmp_path):
     write(tmp_path / "a.java", JAVA)
     write(tmp_path / "b.java", JAVA)

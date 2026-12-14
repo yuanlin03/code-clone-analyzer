@@ -1,9 +1,11 @@
 """Deterministic recursive pairwise analysis of Java source directories."""
 
 import os
-from dataclasses import dataclass, replace
+from dataclasses import dataclass, field, replace
 from itertools import combinations
 from pathlib import Path
+from types import MappingProxyType
+from typing import Mapping
 from typing import Literal
 
 from .analysis import AnalysisConfig, PairAnalysisResult, PreparedJavaSource, compare_prepared_sources, prepare_java_source
@@ -52,6 +54,8 @@ class BatchAnalysisResult:
     mode: str
     screening_threshold: float | None
     sort_by: str
+    prepared_sources: Mapping[str, PreparedJavaSource] = field(
+        default_factory=lambda: MappingProxyType({}))
 
 
 def _discover(root: Path) -> list[Path]:
@@ -184,4 +188,6 @@ def analyze_directory(
         mode="screening" if screen else "exhaustive",
         screening_threshold=screen_threshold if screen else None,
         sort_by=sort_by,
+        prepared_sources=(MappingProxyType(dict(prepared))
+                         if effective_config.enable_static_analysis else MappingProxyType({})),
     )

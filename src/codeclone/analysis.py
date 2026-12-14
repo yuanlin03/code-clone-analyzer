@@ -4,6 +4,7 @@ from collections import Counter
 from dataclasses import dataclass, field
 
 from .ast_analyzer import ast_feature_counts
+from .binding import BindingLimits
 from .clone_detector import (
     CloneMatch,
     _source_region,
@@ -15,6 +16,11 @@ from .normalization import IdentifierMode, NormalizationConfig, normalize_tokens
 from .parser import parse_java
 from .resources import ResourceLimitError, ResourceLimits
 from .similarity import cosine_similarity_counts, lcs_length, ngram_cosine_similarity
+from .semantic_analyzer import SemanticLimits
+from .semantic_file_analysis import (
+    MethodMatchingMode, PreparedSemanticFile, SemanticFileComparison, compare_semantic_files,
+    prepare_semantic_file,
+)
 from .tokenizer import tokenize_java
 
 
@@ -28,12 +34,38 @@ class AnalysisConfig:
     ngram_size: int = 3
     min_clone_tokens: int = 15
     limits: ResourceLimits = field(default_factory=ResourceLimits)
+    # Static analysis remains opt-in until the later CLI/UI integration phase.
+    enable_static_analysis: bool = False
+    method_matching_threshold: float = 0.50
+    max_candidate_method_pairs: int = 10_000
+    method_matching_normalization: NormalizationConfig = field(
+        default_factory=lambda: NormalizationConfig(IdentifierMode.GENERIC, False)
+    )
+    binding_limits: BindingLimits = field(default_factory=BindingLimits)
+    semantic_limits: SemanticLimits = field(default_factory=SemanticLimits)
+    method_matching_mode: MethodMatchingMode = MethodMatchingMode.TOKEN_ONLY
 
     def __post_init__(self):
         if isinstance(self.ngram_size, bool) or not isinstance(self.ngram_size, int) or self.ngram_size <= 0:
             raise ValueError("ngram_size must be a positive integer")
         if isinstance(self.min_clone_tokens, bool) or not isinstance(self.min_clone_tokens, int) or self.min_clone_tokens <= 0:
             raise ValueError("min_clone_tokens must be a positive integer")
+        if not isinstance(self.enable_static_analysis, bool):
+            raise ValueError("enable_static_analysis must be a boolean")
+        if (isinstance(self.method_matching_threshold, bool)
+                or not isinstance(self.method_matching_threshold, (int, float))
+                or not 0.0 <= self.method_matching_threshold <= 1.0):
+            raise ValueError("method_matching_threshold must be in [0.0, 1.0]")
+        if (isinstance(self.max_candidate_method_pairs, bool)
+                or not isinstance(self.max_candidate_method_pairs, int)
+                or self.max_candidate_method_pairs <= 0):
+            raise ValueError("max_candidate_method_pairs must be a positive integer")
+        if not isinstance(self.method_matching_normalization, NormalizationConfig):
+            raise ValueError("method_matching_normalization must be a NormalizationConfig")
+        try:
+            object.__setattr__(self, "method_matching_mode", MethodMatchingMode(self.method_matching_mode))
+        except (TypeError, ValueError) as error:
+            raise ValueError("method_matching_mode must be TOKEN_ONLY or SEMANTIC_ASSISTED") from error
 
 
 @dataclass(frozen=True, slots=True)
@@ -46,6 +78,7 @@ class PreparedJavaSource:
     node_features: tuple[tuple[str, int], ...]
     edge_features: tuple[tuple[tuple[str, str, str], int], ...]
     config: AnalysisConfig
+    static_analysis: PreparedSemanticFile | None = None
 
     @property
     def token_count(self) -> int:
@@ -68,6 +101,7 @@ class PairAnalysisResult:
     covered_tokens_b: int
     coverage_a: float
     coverage_b: float
+    static_analysis: SemanticFileComparison | None = None
 
 
 def prepare_java_source(source: str, config: AnalysisConfig | None = None) -> PreparedJavaSource:
@@ -85,6 +119,26 @@ def prepare_java_source(source: str, config: AnalysisConfig | None = None) -> Pr
         raise ResourceLimitError(f"token count {len(tokens)} exceeds max_tokens ({config.limits.max_tokens})")
     normalized = normalize_tokens(tokens, config.normalization)
     nodes, edges = ast_feature_counts(tree)
+    static_result = None
+    if config.enable_static_analysis:
+        try:
+            static_result = prepare_semantic_file(
+                tree, source, tuple(tokens), ngram_size=config.ngram_size,
+                binding_limits=config.binding_limits,
+                semantic_limits=config.semantic_limits,
+                matching_normalization=config.method_matching_normalization,
+            )
+        except Exception as error:
+            # Keep legacy token/AST preparation available when the opt-in
+            # analysis layer fails. The failure remains explicit to callers.
+            from hashlib import sha256
+            from .semantic_features import EvidenceStatus
+            static_result = PreparedSemanticFile(
+                sha256(source.encode("utf-8")).hexdigest(), (),
+                EvidenceStatus.RESOURCE_LIMIT if isinstance(error, ResourceLimitError)
+                else EvidenceStatus.UNSUPPORTED,
+                (f"{type(error).__name__}: {error}",),
+            )
     return PreparedJavaSource(
         source=source,
         tokens=tuple(tokens),
@@ -92,6 +146,7 @@ def prepare_java_source(source: str, config: AnalysisConfig | None = None) -> Pr
         node_features=tuple(nodes.items()),
         edge_features=tuple(edges.items()),
         config=config,
+        static_analysis=static_result,
     )
 
 
@@ -138,6 +193,17 @@ def compare_prepared_sources(a: PreparedJavaSource, b: PreparedJavaSource) -> Pa
     )
     covered_a = interval_union_length([(match.region_a.start_token, match.region_a.end_token) for match in matches])
     covered_b = interval_union_length([(match.region_b.start_token, match.region_b.end_token) for match in matches])
+    static_result = None
+    if config.enable_static_analysis:
+        from .semantic_features import EvidenceStatus
+        empty = PreparedSemanticFile("", (), EvidenceStatus.UNSUPPORTED,
+                                     ("static-analysis artifacts were not prepared",))
+        static_result = compare_semantic_files(
+            a.static_analysis or empty, b.static_analysis or empty,
+            matching_threshold=config.method_matching_threshold,
+            max_candidate_method_pairs=config.max_candidate_method_pairs,
+            matching_mode=config.method_matching_mode,
+        )
     return PairAnalysisResult(
         token_count_a=a.token_count,
         token_count_b=b.token_count,
@@ -151,6 +217,7 @@ def compare_prepared_sources(a: PreparedJavaSource, b: PreparedJavaSource) -> Pa
         covered_tokens_b=covered_b,
         coverage_a=covered_a / a.token_count if a.token_count else 0.0,
         coverage_b=covered_b / b.token_count if b.token_count else 0.0,
+        static_analysis=static_result,
     )
 
 
