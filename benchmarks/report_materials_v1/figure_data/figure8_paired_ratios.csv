@@ -1,0 +1,5 @@
+comparison,measurement,n,mean_ratio,median_paired_ratio,population_sd,source
+B/A,full,99,4.596645627019263,4.491040931857258,1.2916724275590568,runtime_results.csv paired by pair_id
+B/A,prepared,99,1.481422598054071,1.4133172991547787,0.43742266691472165,runtime_results.csv paired by pair_id
+C/A,full,99,4.429094469398263,4.319121528057763,1.2645602980218935,runtime_results.csv paired by pair_id
+C/A,prepared,99,1.4889336866140928,1.4149281611703706,0.41841500842699353,runtime_results.csv paired by pair_id

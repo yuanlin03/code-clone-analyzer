@@ -1,0 +1,5 @@
+category,feature,n,mean,source
+C05,Raw,10,0.0,pair_results.jsonl:level_a.metrics
+C05,Constant-aware,10,1.0,pair_results.jsonl:level_a.metrics
+C08,Raw,10,0.23333333333333334,pair_results.jsonl:level_a.metrics
+C08,Constant-aware,10,0.23333333333333334,pair_results.jsonl:level_a.metrics

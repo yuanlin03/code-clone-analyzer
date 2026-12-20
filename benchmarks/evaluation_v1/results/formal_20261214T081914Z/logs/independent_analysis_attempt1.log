@@ -1,0 +1,9 @@
+COMMAND <python> benchmarks/evaluation_v1/results/formal_20261214T081914Z/logs/independent_analysis.py
+EXIT_STATUS 1
+STDOUT
+
+STDERR
+Traceback (most recent call last):
+  File "./benchmarks/evaluation_v1/results/formal_20261214T081914Z/logs/independent_analysis.py", line 14, in <module>
+    from stats import describe, classification, roc_auc
+ModuleNotFoundError: No module named 'stats'

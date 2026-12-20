@@ -1,0 +1,13 @@
+category,mode,metric,n,mean,source
+C01,RAW,token_lcs_similarity,10,0.972972972972973,pair_results.jsonl:e1_normalization
+C01,RAW,token_ngram_cosine_similarity,10,0.9428571428571428,pair_results.jsonl:e1_normalization
+C01,GENERIC,token_lcs_similarity,10,1.0,pair_results.jsonl:e1_normalization
+C01,GENERIC,token_ngram_cosine_similarity,10,1.0,pair_results.jsonl:e1_normalization
+C01,CONSISTENT,token_lcs_similarity,10,1.0,pair_results.jsonl:e1_normalization
+C01,CONSISTENT,token_ngram_cosine_similarity,10,1.0,pair_results.jsonl:e1_normalization
+C02,RAW,token_lcs_similarity,10,0.6986718134568952,pair_results.jsonl:e1_normalization
+C02,RAW,token_ngram_cosine_similarity,10,0.16334546379672918,pair_results.jsonl:e1_normalization
+C02,GENERIC,token_lcs_similarity,10,1.0,pair_results.jsonl:e1_normalization
+C02,GENERIC,token_ngram_cosine_similarity,10,1.0,pair_results.jsonl:e1_normalization
+C02,CONSISTENT,token_lcs_similarity,10,1.0,pair_results.jsonl:e1_normalization
+C02,CONSISTENT,token_ngram_cosine_similarity,10,1.0,pair_results.jsonl:e1_normalization

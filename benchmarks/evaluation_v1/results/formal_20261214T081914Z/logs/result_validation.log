@@ -1,0 +1,6 @@
+COMMAND <python> benchmarks/evaluation_v1/validate_results.py benchmarks/evaluation_v1/results/formal_20261214T081914Z
+EXIT_STATUS 0
+STDOUT
+{"pair_count": 100, "failure_count": 1, "schema_version": 1, "valid": true}
+
+STDERR

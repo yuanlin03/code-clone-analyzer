@@ -1,0 +1,5 @@
+category,feature,n,mean,source
+C04,Original def-use,10,0.8797170203081713,pair_results.jsonl:level_a.metrics
+C04,Liveness-aware def-use,10,1.0,pair_results.jsonl:level_a.metrics
+C09,Original def-use,10,0.7154916751374653,pair_results.jsonl:level_a.metrics
+C09,Liveness-aware def-use,10,0.7154916751374653,pair_results.jsonl:level_a.metrics

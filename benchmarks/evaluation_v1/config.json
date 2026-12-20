@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "experiment_version": "evaluation_v1",
+  "dataset": "../controlled_v1/manifest.json",
+  "dataset_manifest_sha256": "ff42ea7ad4d7884327b8f491821a94e7262c82f02adac54eaddce6f285562884",
+  "frozen_release_commit": "b45d04cc842702e11c2ad0697d8ad05e09bef769",
+  "fixed": {
+    "method_matching_threshold": 0.5,
+    "classification_threshold": 0.5,
+    "ngram_size": 3,
+    "minimum_local_clone_tokens": 15,
+    "normalization": "GENERIC",
+    "preserve_literals": true,
+    "batch_screening": false,
+    "primary_configuration": "B"
+  },
+  "configurations": {
+    "A": {"description": "Legacy lexical/syntactic", "static_analysis": false, "matching_mode": "TOKEN_ONLY"},
+    "B": {"description": "Static analysis with token-only matching", "static_analysis": true, "matching_mode": "TOKEN_ONLY"},
+    "C": {"description": "Static analysis with semantic-assisted matching", "static_analysis": true, "matching_mode": "SEMANTIC_ASSISTED"}
+  },
+  "e1_normalization_modes": ["RAW", "GENERIC", "CONSISTENT"],
+  "runtime": {"formal_warmups": 1, "formal_repetitions": 5, "smoke_warmups": 1, "smoke_repetitions": 2, "timing_clock": "time.perf_counter_ns"},
+  "smoke_pair_ids": ["C02-P01", "C03-P01", "C04-P01", "C05-P01", "C06-P01", "C09-P01", "C10-P01", "C10-P09"]
+}

@@ -1,0 +1,21 @@
+pair_id,category,behavioral_relationship,raw_expression_similarity,constant_aware_expression_similarity,paired_delta,fold_evidence_count_a,fold_evidence_count_b,interpretation
+C05-P01,C05,equivalent_by_construction,0.0,1.0,1.0,1,0,equivalent_constant_rewrite_with_fold_evidence_and_increased_similarity
+C05-P02,C05,equivalent_by_construction,0.0,1.0,1.0,1,0,equivalent_constant_rewrite_with_fold_evidence_and_increased_similarity
+C05-P03,C05,equivalent_by_construction,0.0,1.0,1.0,1,0,equivalent_constant_rewrite_with_fold_evidence_and_increased_similarity
+C05-P04,C05,equivalent_by_construction,0.0,1.0,1.0,1,0,equivalent_constant_rewrite_with_fold_evidence_and_increased_similarity
+C05-P05,C05,equivalent_by_construction,0.0,1.0,1.0,1,0,equivalent_constant_rewrite_with_fold_evidence_and_increased_similarity
+C05-P06,C05,equivalent_by_construction,0.0,1.0,1.0,1,0,equivalent_constant_rewrite_with_fold_evidence_and_increased_similarity
+C05-P07,C05,equivalent_by_construction,0.0,1.0,1.0,1,0,equivalent_constant_rewrite_with_fold_evidence_and_increased_similarity
+C05-P08,C05,equivalent_by_construction,0.0,1.0,1.0,1,0,equivalent_constant_rewrite_with_fold_evidence_and_increased_similarity
+C05-P09,C05,equivalent_by_construction,0.0,1.0,1.0,1,0,equivalent_constant_rewrite_with_fold_evidence_and_increased_similarity
+C05-P10,C05,equivalent_by_construction,0.0,1.0,1.0,1,0,equivalent_constant_rewrite_with_fold_evidence_and_increased_similarity
+C08-P01,C08,behaviorally_different,0.0,0.0,0.0,0,0,"different_constant_control; score change is descriptive, not a clone label"
+C08-P02,C08,behaviorally_different,0.0,0.0,0.0,0,0,"different_constant_control; score change is descriptive, not a clone label"
+C08-P03,C08,behaviorally_different,0.6666666666666667,0.6666666666666667,0.0,0,0,"different_constant_control; score change is descriptive, not a clone label"
+C08-P04,C08,behaviorally_different,0.0,0.0,0.0,0,0,"different_constant_control; score change is descriptive, not a clone label"
+C08-P05,C08,behaviorally_different,0.0,0.0,0.0,0,0,"different_constant_control; score change is descriptive, not a clone label"
+C08-P06,C08,behaviorally_different,0.0,0.0,0.0,0,0,"different_constant_control; score change is descriptive, not a clone label"
+C08-P07,C08,behaviorally_different,1.0,1.0,0.0,0,0,"different_constant_control; score change is descriptive, not a clone label"
+C08-P08,C08,behaviorally_different,0.6666666666666667,0.6666666666666667,0.0,0,0,"different_constant_control; score change is descriptive, not a clone label"
+C08-P09,C08,behaviorally_different,0.0,0.0,0.0,0,0,"different_constant_control; score change is descriptive, not a clone label"
+C08-P10,C08,behaviorally_different,0.0,0.0,0.0,0,0,"different_constant_control; score change is descriptive, not a clone label"

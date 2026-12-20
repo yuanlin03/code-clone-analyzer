@@ -1,0 +1,2158 @@
+{
+  "schema_version": 1,
+  "passed_checks": 428,
+  "failed_checks": 0,
+  "checks": [
+    {
+      "check": "frozen HEAD and tag",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "production tree unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "dataset manifest hash",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "formal result manifest has 33 entries",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "formal checksum ablation_summary.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "formal checksum category_summary.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "formal checksum common_subset_summary.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "formal checksum constant_ablation.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "formal checksum discrimination_summary.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "formal checksum failures.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "formal checksum filtering_results.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "formal checksum folding_results.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "formal checksum formal_analysis.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "formal checksum logs/compileall_final.log",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "formal checksum logs/dataset_validation_final.log",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "formal checksum logs/environment_details.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "formal checksum logs/execution_record.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "formal checksum logs/existing_summarizer.log",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "formal checksum logs/final_integrity.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "formal checksum logs/final_result_validation.log",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "formal checksum logs/formal_execution.log",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "formal checksum logs/framework_tests_final.log",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "formal checksum logs/git_diff_check_final.log",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "formal checksum logs/independent_analysis.log",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "formal checksum logs/independent_analysis.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "formal checksum logs/independent_analysis_attempt1.log",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "formal checksum logs/pip_check_final.log",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "formal checksum logs/production_tests_final.log",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "formal checksum logs/result_validation.log",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "formal checksum logs/smoke_validation_final.log",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "formal checksum matching_results.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "formal checksum matching_summary.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "formal checksum method_metrics.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "formal checksum pair_metrics.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "formal checksum pair_results.jsonl",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "formal checksum run_metadata.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "formal checksum runtime_results.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "formal result checksum manifest hash",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "existing formal result validator",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "eight core SVG figures plus supplementary panels",
+      "passed": true,
+      "detail": [
+        "figure1_identifier_normalization.svg",
+        "figure2_control_flow.svg",
+        "figure3_data_dependence.svg",
+        "figure4_liveness_ablation.svg",
+        "figure5_constant_ablation.svg",
+        "figure6_matching_by_category.svg",
+        "figure6_matching_overall.svg",
+        "figure7_controlled_discrimination_auc.svg",
+        "figure8_paired_overhead.svg",
+        "figure8_runtime.svg"
+      ]
+    },
+    {
+      "check": "figure file figure1_identifier_normalization.svg",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "figure file figure2_control_flow.svg",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "figure file figure3_data_dependence.svg",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "figure file figure4_liveness_ablation.svg",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "figure file figure5_constant_ablation.svg",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "figure file figure6_matching_overall.svg",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "figure file figure6_matching_by_category.svg",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "figure file figure7_controlled_discrimination_auc.svg",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "figure file figure8_runtime.svg",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "figure file figure8_paired_overhead.svg",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Figure 7 reference line and ablation highlighting",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Figure 8 runtime unit labels",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "PNG/PDF omission documented",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "10 representative pair records",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "C02-P01 source_a exact copy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "C02-P01 source_b exact copy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "C03-P01 source_a exact copy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "C03-P01 source_b exact copy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "C06-P07 source_a exact copy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "C06-P07 source_b exact copy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "C04-P01 source_a exact copy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "C04-P01 source_b exact copy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "C09-P01 source_a exact copy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "C09-P01 source_b exact copy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "C05-P01 source_a exact copy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "C05-P01 source_b exact copy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "C07-P01 source_a exact copy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "C07-P01 source_b exact copy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "C10-P03 source_a exact copy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "C10-P03 source_b exact copy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "C10-P09 source_a exact copy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "C10-P09 source_b exact copy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "C08-P07 source_a exact copy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "C08-P07 source_b exact copy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "raw category mean C01 AST node",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "raw category mean C01 AST edge",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "raw category mean C01 CFG node",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "raw category mean C01 CFG edge",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "raw category mean C01 CFG combined",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "raw category mean C07 AST node",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "raw category mean C07 AST edge",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "raw category mean C07 CFG node",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "raw category mean C07 CFG edge",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "raw category mean C07 CFG combined",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "raw category mean C08 AST node",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "raw category mean C08 AST edge",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "raw category mean C08 CFG node",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "raw category mean C08 CFG edge",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "raw category mean C08 CFG combined",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "raw category mean C03 Token LCS",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "raw category mean C03 Token n-gram",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "raw category mean C03 AST node",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "raw category mean C03 AST edge",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "raw category mean C03 Def-use",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "raw category mean C03 Live def-use",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "raw category mean C06 Token LCS",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "raw category mean C06 Token n-gram",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "raw category mean C06 AST node",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "raw category mean C06 AST edge",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "raw category mean C06 Def-use",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "raw category mean C06 Live def-use",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "C04 paired mean delta",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "C09 paired mean delta",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "C05 paired mean delta",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "C08 paired mean delta",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "C04 intended filtering denominator",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "C04 intended filtering outcomes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "C09 intended filtering denominator",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "C09 intended filtering outcomes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "E6 recovery and recall",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "all 11 plotted AUCs sourced",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "E7 live-DU AUC gain",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "E7 constant expression AUC gain",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "paired runtime ratio B/A full",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "paired runtime ratio B/A prepared",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "paired runtime ratio C/A full",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "paired runtime ratio C/A prepared",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "report document README.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "report document findings.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "report document limitations.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "report document representative_cases.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "report document result_tables.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "report document result_tables.tex",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "representative case interpretations populated",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "T1-T8 coverage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure5_constant_ablation.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure5_constant_ablation.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure5_constant_ablation.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure5_constant_ablation.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure5_constant_ablation.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure5_constant_ablation.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure5_constant_ablation.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure5_constant_ablation.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure1_identifier_normalization.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure1_identifier_normalization.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure1_identifier_normalization.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure1_identifier_normalization.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure1_identifier_normalization.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure1_identifier_normalization.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure1_identifier_normalization.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure1_identifier_normalization.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure1_identifier_normalization.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure1_identifier_normalization.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure1_identifier_normalization.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure1_identifier_normalization.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure1_identifier_normalization.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure1_identifier_normalization.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure1_identifier_normalization.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure1_identifier_normalization.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure1_identifier_normalization.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure1_identifier_normalization.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure1_identifier_normalization.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure1_identifier_normalization.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure1_identifier_normalization.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure1_identifier_normalization.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure1_identifier_normalization.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure1_identifier_normalization.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure4_intended_filter_decisions.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure4_intended_filter_decisions.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure4_intended_filter_decisions.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure4_intended_filter_decisions.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure4_intended_filter_decisions.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure4_intended_filter_decisions.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure4_intended_filter_decisions.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_by_category.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure8_paired_ratios.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure8_paired_ratios.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure8_paired_ratios.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure8_paired_ratios.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure8_paired_ratios.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure8_paired_ratios.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure8_paired_ratios.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure8_paired_ratios.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure8_paired_ratios.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure8_paired_ratios.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure8_paired_ratios.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure8_paired_ratios.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure8_paired_ratios.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure8_paired_ratios.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure8_paired_ratios.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure8_paired_ratios.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure2_control_flow.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure2_control_flow.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure2_control_flow.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure2_control_flow.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure2_control_flow.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure2_control_flow.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure2_control_flow.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure2_control_flow.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure2_control_flow.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure2_control_flow.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure2_control_flow.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure2_control_flow.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure2_control_flow.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure2_control_flow.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure2_control_flow.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure2_control_flow.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure2_control_flow.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure2_control_flow.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure2_control_flow.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure2_control_flow.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure2_control_flow.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure2_control_flow.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure2_control_flow.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure2_control_flow.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure2_control_flow.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure2_control_flow.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure2_control_flow.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure2_control_flow.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure2_control_flow.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure2_control_flow.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure4_liveness_ablation.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure4_liveness_ablation.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure4_liveness_ablation.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure4_liveness_ablation.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure4_liveness_ablation.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure4_liveness_ablation.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure4_liveness_ablation.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure4_liveness_ablation.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure3_data_dependence.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure3_data_dependence.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure3_data_dependence.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure3_data_dependence.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure3_data_dependence.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure3_data_dependence.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure3_data_dependence.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure3_data_dependence.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure3_data_dependence.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure3_data_dependence.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure3_data_dependence.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure3_data_dependence.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure3_data_dependence.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure3_data_dependence.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure3_data_dependence.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure3_data_dependence.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure3_data_dependence.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure3_data_dependence.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure3_data_dependence.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure3_data_dependence.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure3_data_dependence.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure3_data_dependence.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure3_data_dependence.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure3_data_dependence.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure7_auc.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure7_auc.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure7_auc.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure7_auc.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure7_auc.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure7_auc.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure7_auc.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure7_auc.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure7_auc.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure7_auc.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure7_auc.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure7_auc.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure7_auc.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure7_auc.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure7_auc.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure7_auc.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure7_auc.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure7_auc.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure7_auc.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure7_auc.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure7_auc.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure7_auc.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure7_auc.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure7_auc.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure7_auc.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure7_auc.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure7_auc.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure7_auc.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure7_auc.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure7_auc.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure7_auc.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure7_auc.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure7_auc.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure7_auc.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure7_auc.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure7_auc.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure7_auc.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure7_auc.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure7_auc.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure7_auc.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure7_auc.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure7_auc.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure7_auc.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure7_auc.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure5_paired_deltas.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure5_paired_deltas.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure5_paired_deltas.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure5_paired_deltas.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure8_runtime.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure8_runtime.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure8_runtime.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure8_runtime.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure8_runtime.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure8_runtime.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure8_runtime.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure8_runtime.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure8_runtime.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure8_runtime.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure8_runtime.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure8_runtime.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure8_runtime.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure8_runtime.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure8_runtime.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure8_runtime.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure8_runtime.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure8_runtime.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure8_runtime.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure8_runtime.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure8_runtime.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure8_runtime.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure8_runtime.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure8_runtime.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_overall.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_overall.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_overall.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_overall.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_overall.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_overall.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_overall.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_overall.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_overall.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_overall.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_overall.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_overall.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_overall.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finite plotted numeric figure6_matching_overall.csv",
+      "passed": true,
+      "detail": null
+    }
+  ]
+}

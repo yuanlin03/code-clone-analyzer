@@ -1,0 +1,18 @@
+[
+  {
+    "pair_id": "C10-P09",
+    "category": "C10",
+    "family_id": "F-C10-09",
+    "behavioral_relationship": "not_applicable",
+    "expected_analysis_support": "invalid_java",
+    "expected_analysis_support_a": "supported_scalar",
+    "expected_analysis_support_b": "invalid_java",
+    "target_analysis_technique": "parser_boundary",
+    "source_a": "sources/C10-P09_A.java",
+    "source_b": "sources/C10-P09_B.java",
+    "transformation_description": "Exercise unsupported syntax, supported-vs-unsupported status, valid empty evidence, or intentional parse failure.",
+    "status": "invalid_input",
+    "exception": "JavaSyntaxError",
+    "message": "Invalid Java syntax: missing node at byte 58"
+  }
+]

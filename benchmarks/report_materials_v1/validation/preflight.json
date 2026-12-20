@@ -1,0 +1,14 @@
+{
+  "head": "b45d04cc842702e11c2ad0697d8ad05e09bef769",
+  "tag": "b45d04cc842702e11c2ad0697d8ad05e09bef769",
+  "dataset_manifest_sha256": "ff42ea7ad4d7884327b8f491821a94e7262c82f02adac54eaddce6f285562884",
+  "formal_entries": 33,
+  "formal_manifest_sha256": "646f5c51ab52601e4ac173d41bb8f589f6ca25ec08c2c3ab20732983ad36c407",
+  "plotting_libraries_available": {
+    "matplotlib": false,
+    "numpy": false,
+    "pandas": false,
+    "PIL": false
+  },
+  "format": "SVG"
+}

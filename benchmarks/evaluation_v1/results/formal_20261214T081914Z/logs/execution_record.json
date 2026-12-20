@@ -1,0 +1,20 @@
+{
+  "start_utc": "2026-12-14T08:19:32.428595+00:00",
+  "end_utc": "2026-12-14T08:19:41.145068+00:00",
+  "wall_seconds": 8.716469123,
+  "exit_status": 0,
+  "command": [
+    "<python>",
+    "benchmarks/evaluation_v1/run_evaluation.py",
+    "--formal",
+    "--output",
+    "benchmarks/evaluation_v1/results/formal_20261214T081914Z"
+  ],
+  "output_directory": "./benchmarks/evaluation_v1/results/formal_20261214T081914Z",
+  "log_file": "./benchmarks/evaluation_v1/execution_logs/formal_20261214T081914Z.log",
+  "python": "3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "machine": "x86_64",
+  "processor": "x86_64",
+  "cpu_count": 22
+}

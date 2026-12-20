@@ -1,0 +1,13 @@
+category,relationship,feature,n,mean,source
+C03,equivalent,Token LCS,10,0.9126734505087881,category_summary.csv
+C03,equivalent,Token n-gram,10,0.9833649383466314,category_summary.csv
+C03,equivalent,AST node,10,1.0,category_summary.csv
+C03,equivalent,AST edge,10,1.0,category_summary.csv
+C03,equivalent,Def-use,10,1.0,category_summary.csv
+C03,equivalent,Live def-use,10,1.0,category_summary.csv
+C06,behaviorally different,Token LCS,10,0.9946657183499289,category_summary.csv
+C06,behaviorally different,Token n-gram,10,0.9922105426395312,category_summary.csv
+C06,behaviorally different,AST node,10,0.9992283305359737,category_summary.csv
+C06,behaviorally different,AST edge,10,0.9971667856074806,category_summary.csv
+C06,behaviorally different,Def-use,10,0.749738902004884,category_summary.csv
+C06,behaviorally different,Live def-use,10,0.6403375042234399,category_summary.csv

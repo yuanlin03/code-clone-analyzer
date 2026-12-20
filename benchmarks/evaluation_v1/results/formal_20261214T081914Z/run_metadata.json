@@ -1,0 +1,275 @@
+{
+  "schema_version": 1,
+  "run_kind": "formal",
+  "formal_results": true,
+  "dataset_manifest_sha256": "ff42ea7ad4d7884327b8f491821a94e7262c82f02adac54eaddce6f285562884",
+  "frozen_release_commit": "b45d04cc842702e11c2ad0697d8ad05e09bef769",
+  "pair_ids": [
+    "C01-P01",
+    "C01-P02",
+    "C01-P03",
+    "C01-P04",
+    "C01-P05",
+    "C01-P06",
+    "C01-P07",
+    "C01-P08",
+    "C01-P09",
+    "C01-P10",
+    "C02-P01",
+    "C02-P02",
+    "C02-P03",
+    "C02-P04",
+    "C02-P05",
+    "C02-P06",
+    "C02-P07",
+    "C02-P08",
+    "C02-P09",
+    "C02-P10",
+    "C03-P01",
+    "C03-P02",
+    "C03-P03",
+    "C03-P04",
+    "C03-P05",
+    "C03-P06",
+    "C03-P07",
+    "C03-P08",
+    "C03-P09",
+    "C03-P10",
+    "C04-P01",
+    "C04-P02",
+    "C04-P03",
+    "C04-P04",
+    "C04-P05",
+    "C04-P06",
+    "C04-P07",
+    "C04-P08",
+    "C04-P09",
+    "C04-P10",
+    "C05-P01",
+    "C05-P02",
+    "C05-P03",
+    "C05-P04",
+    "C05-P05",
+    "C05-P06",
+    "C05-P07",
+    "C05-P08",
+    "C05-P09",
+    "C05-P10",
+    "C06-P01",
+    "C06-P02",
+    "C06-P03",
+    "C06-P04",
+    "C06-P05",
+    "C06-P06",
+    "C06-P07",
+    "C06-P08",
+    "C06-P09",
+    "C06-P10",
+    "C07-P01",
+    "C07-P02",
+    "C07-P03",
+    "C07-P04",
+    "C07-P05",
+    "C07-P06",
+    "C07-P07",
+    "C07-P08",
+    "C07-P09",
+    "C07-P10",
+    "C08-P01",
+    "C08-P02",
+    "C08-P03",
+    "C08-P04",
+    "C08-P05",
+    "C08-P06",
+    "C08-P07",
+    "C08-P08",
+    "C08-P09",
+    "C08-P10",
+    "C09-P01",
+    "C09-P02",
+    "C09-P03",
+    "C09-P04",
+    "C09-P05",
+    "C09-P06",
+    "C09-P07",
+    "C09-P08",
+    "C09-P09",
+    "C09-P10",
+    "C10-P01",
+    "C10-P02",
+    "C10-P03",
+    "C10-P04",
+    "C10-P05",
+    "C10-P06",
+    "C10-P07",
+    "C10-P08",
+    "C10-P09",
+    "C10-P10"
+  ],
+  "configuration": {
+    "schema_version": 1,
+    "experiment_version": "evaluation_v1",
+    "dataset": "../controlled_v1/manifest.json",
+    "dataset_manifest_sha256": "ff42ea7ad4d7884327b8f491821a94e7262c82f02adac54eaddce6f285562884",
+    "frozen_release_commit": "b45d04cc842702e11c2ad0697d8ad05e09bef769",
+    "fixed": {
+      "method_matching_threshold": 0.5,
+      "classification_threshold": 0.5,
+      "ngram_size": 3,
+      "minimum_local_clone_tokens": 15,
+      "normalization": "GENERIC",
+      "preserve_literals": true,
+      "batch_screening": false,
+      "primary_configuration": "B"
+    },
+    "configurations": {
+      "A": {
+        "description": "Legacy lexical/syntactic",
+        "static_analysis": false,
+        "matching_mode": "TOKEN_ONLY"
+      },
+      "B": {
+        "description": "Static analysis with token-only matching",
+        "static_analysis": true,
+        "matching_mode": "TOKEN_ONLY"
+      },
+      "C": {
+        "description": "Static analysis with semantic-assisted matching",
+        "static_analysis": true,
+        "matching_mode": "SEMANTIC_ASSISTED"
+      }
+    },
+    "e1_normalization_modes": [
+      "RAW",
+      "GENERIC",
+      "CONSISTENT"
+    ],
+    "runtime": {
+      "formal_warmups": 1,
+      "formal_repetitions": 5,
+      "smoke_warmups": 1,
+      "smoke_repetitions": 2,
+      "timing_clock": "time.perf_counter_ns"
+    },
+    "smoke_pair_ids": [
+      "C02-P01",
+      "C03-P01",
+      "C04-P01",
+      "C05-P01",
+      "C06-P01",
+      "C09-P01",
+      "C10-P01",
+      "C10-P09"
+    ]
+  },
+  "environment": {
+    "python": "3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]",
+    "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "machine": "x86_64",
+    "processor": "x86_64",
+    "cpu_count": 22
+  },
+  "warmups": 1,
+  "timed_repetitions": 5,
+  "effective_api_config": {
+    "normalization": {
+      "identifier_mode": "generic",
+      "normalize_literals": false
+    },
+    "ngram_size": 3,
+    "min_clone_tokens": 15,
+    "limits": {
+      "max_source_bytes": 1048576,
+      "max_tokens": 5000,
+      "max_batch_files": 50,
+      "max_dp_cells": 4000000,
+      "max_matches": 10000
+    },
+    "enable_static_analysis": true,
+    "method_matching_threshold": 0.5,
+    "max_candidate_method_pairs": 10000,
+    "method_matching_normalization": {
+      "identifier_mode": "generic",
+      "normalize_literals": false
+    },
+    "binding_limits": {
+      "max_methods": 500,
+      "max_statement_units": 2000,
+      "max_traversal_depth": 256
+    },
+    "semantic_limits": {
+      "cfg": {
+        "max_nodes": 2000,
+        "max_edges": 5000,
+        "max_depth": 256
+      },
+      "reaching_definitions": {
+        "max_definitions_per_method": 2000,
+        "dataflow": {
+          "max_worklist_operations": 100000,
+          "max_fact_size": null
+        }
+      },
+      "def_use": {
+        "max_edges_per_method": 20000,
+        "max_use_occurrences_per_method": 20000
+      },
+      "liveness": {
+        "max_write_occurrences_per_method": 20000,
+        "dataflow": {
+          "max_worklist_operations": 100000,
+          "max_fact_size": null
+        }
+      },
+      "constant_propagation": {
+        "max_expression_observations_per_method": 20000,
+        "max_expression_depth": 256,
+        "dataflow": {
+          "max_worklist_operations": 100000,
+          "max_fact_size": null
+        }
+      }
+    },
+    "method_matching_mode": "token_only"
+  },
+  "runtime_summary": [
+    {
+      "configuration": "A",
+      "pair_count": 99,
+      "count": 99,
+      "mean": 922200.8585858586,
+      "median": 904998.0,
+      "stddev_population": 312746.0914593356
+    },
+    {
+      "configuration": "B",
+      "pair_count": 99,
+      "count": 99,
+      "mean": 4067187.262626263,
+      "median": 4000917.0,
+      "stddev_population": 1291296.8267555453
+    },
+    {
+      "configuration": "C",
+      "pair_count": 99,
+      "count": 99,
+      "mean": 3920886.626262626,
+      "median": 3790780.0,
+      "stddev_population": 1257756.857540331
+    }
+  ],
+  "runtime_overhead_ratios_vs_A": {
+    "B": {
+      "count": 99,
+      "mean": 4.596645627019263,
+      "median": 4.491040931857258,
+      "stddev_population": 1.2916724275590565
+    },
+    "C": {
+      "count": 99,
+      "mean": 4.429094469398263,
+      "median": 4.319121528057763,
+      "stddev_population": 1.2645602980218935
+    }
+  }
+}

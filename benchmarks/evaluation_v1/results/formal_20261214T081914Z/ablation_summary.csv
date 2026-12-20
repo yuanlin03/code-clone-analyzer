@@ -1,0 +1,5 @@
+category,feature_a,feature_b,pair_ids,paired_count,mean_delta_b_minus_a
+C04,def_use_similarity,liveness_aware_def_use_similarity,"[""C04-P01"", ""C04-P02"", ""C04-P03"", ""C04-P04"", ""C04-P05"", ""C04-P06"", ""C04-P07"", ""C04-P08"", ""C04-P09"", ""C04-P10""]",10,0.12028297969182865
+C09,def_use_similarity,liveness_aware_def_use_similarity,"[""C09-P01"", ""C09-P02"", ""C09-P03"", ""C09-P04"", ""C09-P05"", ""C09-P06"", ""C09-P07"", ""C09-P08"", ""C09-P09"", ""C09-P10""]",10,0.0
+C05,raw_expression_similarity,constant_aware_expression_similarity,"[""C05-P01"", ""C05-P02"", ""C05-P03"", ""C05-P04"", ""C05-P05"", ""C05-P06"", ""C05-P07"", ""C05-P08"", ""C05-P09"", ""C05-P10""]",10,1.0
+C08,raw_expression_similarity,constant_aware_expression_similarity,"[""C08-P01"", ""C08-P02"", ""C08-P03"", ""C08-P04"", ""C08-P05"", ""C08-P06"", ""C08-P07"", ""C08-P08"", ""C08-P09"", ""C08-P10""]",10,0.0

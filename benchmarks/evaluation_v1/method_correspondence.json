@@ -1,0 +1,806 @@
+{
+  "schema_version": 1,
+  "policy": "Design-supplied correspondence: use the controlled dataset manifest declared method_name_a and method_name_b. The runner resolves these names against each prepared method inventory; this mapping is supplied by experimental design and is not discovered by the analyzer. Duplicate or missing names are unavailable.",
+  "annotations": [
+    {
+      "pair_id": "C01-P01",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C01-P02",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C01-P03",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C01-P04",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C01-P05",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C01-P06",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C01-P07",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C01-P08",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C01-P09",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C01-P10",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C02-P01",
+      "method_name_a": "run",
+      "method_name_b": "execute",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C02-P02",
+      "method_name_a": "run",
+      "method_name_b": "execute",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C02-P03",
+      "method_name_a": "run",
+      "method_name_b": "execute",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C02-P04",
+      "method_name_a": "run",
+      "method_name_b": "execute",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C02-P05",
+      "method_name_a": "run",
+      "method_name_b": "execute",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C02-P06",
+      "method_name_a": "run",
+      "method_name_b": "execute",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C02-P07",
+      "method_name_a": "run",
+      "method_name_b": "execute",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C02-P08",
+      "method_name_a": "run",
+      "method_name_b": "execute",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C02-P09",
+      "method_name_a": "run",
+      "method_name_b": "execute",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C02-P10",
+      "method_name_a": "run",
+      "method_name_b": "execute",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C03-P01",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C03-P02",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C03-P03",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C03-P04",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C03-P05",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C03-P06",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C03-P07",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C03-P08",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C03-P09",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C03-P10",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C04-P01",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C04-P02",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C04-P03",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C04-P04",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C04-P05",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C04-P06",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C04-P07",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C04-P08",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C04-P09",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C04-P10",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C05-P01",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C05-P02",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C05-P03",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C05-P04",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C05-P05",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C05-P06",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C05-P07",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C05-P08",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C05-P09",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C05-P10",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C06-P01",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C06-P02",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C06-P03",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C06-P04",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C06-P05",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C06-P06",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C06-P07",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C06-P08",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C06-P09",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C06-P10",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C07-P01",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C07-P02",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C07-P03",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C07-P04",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C07-P05",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C07-P06",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C07-P07",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C07-P08",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C07-P09",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C07-P10",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C08-P01",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C08-P02",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C08-P03",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C08-P04",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C08-P05",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C08-P06",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C08-P07",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C08-P08",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C08-P09",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C08-P10",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C09-P01",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C09-P02",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C09-P03",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C09-P04",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C09-P05",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C09-P06",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C09-P07",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C09-P08",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C09-P09",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C09-P10",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C10-P01",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C10-P02",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C10-P03",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C10-P04",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C10-P05",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C10-P06",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C10-P07",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C10-P08",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C10-P09",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    },
+    {
+      "pair_id": "C10-P10",
+      "method_name_a": "run",
+      "method_name_b": "run",
+      "status": "design_supplied",
+      "source": "controlled_v1 manifest declaration",
+      "rationale": "The dataset identifies the transformed target method by declared method name on each side; resolution is checked against actual inventories at run time."
+    }
+  ]
+}

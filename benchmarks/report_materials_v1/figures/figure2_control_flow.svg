@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="570" viewBox="0 0 1160 570">
+<rect width="100%" height="100%" fill="white"/>
+<text x="580.0" y="34" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="bold" fill="#263238">Figure 2. Structural evidence across control cases</text>
+<line x1="90" y1="455.0" x2="1130" y2="455.0" stroke="#dce2e5"/>
+<text x="78" y="459.0" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="normal" fill="#263238">0.0</text>
+<line x1="90" y1="378.40000000000003" x2="1130" y2="378.40000000000003" stroke="#dce2e5"/>
+<text x="78" y="382.40000000000003" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="normal" fill="#263238">0.2</text>
+<line x1="90" y1="301.79999999999995" x2="1130" y2="301.79999999999995" stroke="#dce2e5"/>
+<text x="78" y="305.79999999999995" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="normal" fill="#263238">0.4</text>
+<line x1="90" y1="225.20000000000002" x2="1130" y2="225.20000000000002" stroke="#dce2e5"/>
+<text x="78" y="229.20000000000002" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="normal" fill="#263238">0.6</text>
+<line x1="90" y1="148.59999999999997" x2="1130" y2="148.59999999999997" stroke="#dce2e5"/>
+<text x="78" y="152.59999999999997" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="normal" fill="#263238">0.8</text>
+<line x1="90" y1="72.0" x2="1130" y2="72.0" stroke="#dce2e5"/>
+<text x="78" y="76.0" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="normal" fill="#263238">1.0</text>
+<line x1="90" y1="72" x2="90" y2="455" stroke="#59666d"/>
+<line x1="90" y1="455" x2="1130" y2="455" stroke="#59666d"/>
+<text x="22" y="263.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="normal" fill="#263238" transform="rotate(-90 22 263.5)">Similarity</text>
+<rect x="178.33" y="72.00" width="32.00" height="383.00" fill="#356A8A"/>
+<text x="194.33333333333337" y="68.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="normal" fill="#263238">1.00</text>
+<rect x="212.33" y="72.00" width="32.00" height="383.00" fill="#D08A36"/>
+<text x="228.33333333333337" y="68.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="normal" fill="#263238">1.00</text>
+<rect x="246.33" y="72.00" width="32.00" height="383.00" fill="#4D8A72"/>
+<text x="262.33333333333337" y="68.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="normal" fill="#263238">1.00</text>
+<rect x="280.33" y="72.00" width="32.00" height="383.00" fill="#A85C5C"/>
+<text x="296.33333333333337" y="68.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="normal" fill="#263238">1.00</text>
+<rect x="314.33" y="72.00" width="32.00" height="383.00" fill="#796B9B"/>
+<text x="330.33333333333337" y="68.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="normal" fill="#263238">1.00</text>
+<text x="263.33333333333337" y="477" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="normal" fill="#263238" transform="rotate(0 263.33333333333337 477)">C01 n=10</text>
+<rect x="525.00" y="78.09" width="32.00" height="376.91" fill="#356A8A"/>
+<text x="541.0" y="74.09313476081985" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="normal" fill="#263238">0.98</text>
+<rect x="559.00" y="97.05" width="32.00" height="357.95" fill="#D08A36"/>
+<text x="575.0" y="93.04887184709315" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="normal" fill="#263238">0.93</text>
+<rect x="593.00" y="145.11" width="32.00" height="309.89" fill="#4D8A72"/>
+<text x="609.0" y="141.1105279906592" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="normal" fill="#263238">0.81</text>
+<rect x="627.00" y="190.02" width="32.00" height="264.98" fill="#A85C5C"/>
+<text x="643.0" y="186.02262285599517" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="normal" fill="#263238">0.69</text>
+<rect x="661.00" y="167.57" width="32.00" height="287.43" fill="#796B9B"/>
+<text x="677.0" y="163.5665754233272" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="normal" fill="#263238">0.75</text>
+<text x="610.0" y="477" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="normal" fill="#263238" transform="rotate(0 610.0 477)">C07 n=10</text>
+<rect x="871.67" y="72.00" width="32.00" height="383.00" fill="#356A8A"/>
+<text x="887.6666666666667" y="68.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="normal" fill="#263238">1.00</text>
+<rect x="905.67" y="72.00" width="32.00" height="383.00" fill="#D08A36"/>
+<text x="921.6666666666667" y="68.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="normal" fill="#263238">1.00</text>
+<rect x="939.67" y="72.00" width="32.00" height="383.00" fill="#4D8A72"/>
+<text x="955.6666666666667" y="68.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="normal" fill="#263238">1.00</text>
+<rect x="973.67" y="72.00" width="32.00" height="383.00" fill="#A85C5C"/>
+<text x="989.6666666666667" y="68.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="normal" fill="#263238">1.00</text>
+<rect x="1007.67" y="72.00" width="32.00" height="383.00" fill="#796B9B"/>
+<text x="1023.6666666666667" y="68.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="normal" fill="#263238">1.00</text>
+<text x="956.6666666666667" y="477" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="normal" fill="#263238" transform="rotate(0 956.6666666666667 477)">C08 n=10</text>
+<text x="580.0" y="498" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="normal" fill="#45545b">C07 rewrites are equivalent; C08 changes behaviorally meaningful constants.</text>
+<text x="580.0" y="513" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="normal" fill="#45545b">Lower structural similarity is descriptive, not automatically better or worse.</text>
+<rect x="341.0" y="550" width="11" height="11" fill="#356A8A"/>
+<text x="357.0" y="560" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="normal" fill="#263238">AST node</text>
+<rect x="431.0" y="550" width="11" height="11" fill="#D08A36"/>
+<text x="447.0" y="560" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="normal" fill="#263238">AST edge</text>
+<rect x="521.0" y="550" width="11" height="11" fill="#4D8A72"/>
+<text x="537.0" y="560" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="normal" fill="#263238">CFG node</text>
+<rect x="611.0" y="550" width="11" height="11" fill="#A85C5C"/>
+<text x="627.0" y="560" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="normal" fill="#263238">CFG edge</text>
+<rect x="701.0" y="550" width="11" height="11" fill="#796B9B"/>
+<text x="717.0" y="560" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="normal" fill="#263238">CFG combined</text>
+</svg>

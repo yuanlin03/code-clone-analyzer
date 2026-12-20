@@ -1,0 +1,22 @@
+{
+  "head": "b45d04cc842702e11c2ad0697d8ad05e09bef769",
+  "tag_commit": "b45d04cc842702e11c2ad0697d8ad05e09bef769",
+  "head_and_tag_frozen": true,
+  "production_diff_clean": true,
+  "framework_sha256": {
+    "config.json": "bc1b552f9ce7bd25a9c0f7f0c63182d62e0649b585d5bdf821acf3112f7bb115",
+    "method_correspondence.json": "d497bc5bf9a42699d04d20c36bc13cc441404da526c5031edf1a3dace8374e5a",
+    "run_evaluation.py": "2be0b8dbe59a2ddf91095fa8e298e327f0422c60b45538153051b1c5dd6585d0",
+    "stats.py": "bdd77d84f7b13ae9f8c5b1736b25e08efef517ecee12ce9965bea6dfc71547b1"
+  },
+  "dataset_manifest_sha256": "ff42ea7ad4d7884327b8f491821a94e7262c82f02adac54eaddce6f285562884",
+  "expected_manifest_sha256": true,
+  "dataset_source_hashes": true,
+  "result_validation": {
+    "pair_count": 100,
+    "failure_count": 1,
+    "schema_version": 1,
+    "valid": true
+  },
+  "independent_checks": true
+}

@@ -1,0 +1,16 @@
+category,relationship,feature,n,mean,source
+C01,equivalent control,AST node,10,1.0,category_summary.csv
+C01,equivalent control,AST edge,10,1.0,category_summary.csv
+C01,equivalent control,CFG node,10,1.0,category_summary.csv
+C01,equivalent control,CFG edge,10,1.0,category_summary.csv
+C01,equivalent control,CFG combined,10,1.0,category_summary.csv
+C07,equivalent CFG rewrites,AST node,10,0.9840910319560839,category_summary.csv
+C07,equivalent CFG rewrites,AST edge,10,0.934598245830044,category_summary.csv
+C07,equivalent CFG rewrites,CFG node,10,0.8091108929747801,category_summary.csv
+C07,equivalent CFG rewrites,CFG edge,10,0.6918469377128064,category_summary.csv
+C07,equivalent CFG rewrites,CFG combined,10,0.7504789153437932,category_summary.csv
+C08,different constants,AST node,10,1.0,category_summary.csv
+C08,different constants,AST edge,10,1.0,category_summary.csv
+C08,different constants,CFG node,10,1.0,category_summary.csv
+C08,different constants,CFG edge,10,1.0,category_summary.csv
+C08,different constants,CFG combined,10,1.0,category_summary.csv

@@ -1,0 +1,6 @@
+javac: available; compiled 199 parseable sources; validated 30 behavioral witnesses
+pairs: 100; source files: 200; families: 100
+categories: {"C01": 10, "C02": 10, "C03": 10, "C04": 10, "C05": 10, "C06": 10, "C07": 10, "C08": 10, "C09": 10, "C10": 10}
+behavioral relationships: {"behaviorally_different": 30, "equivalent_by_construction": 60, "not_applicable": 1, "unspecified": 9}
+support sides: {"invalid_java": 1, "supported_scalar": 188, "unsupported_method": 9, "valid_empty_evidence": 2}
+dataset validation: PASS; no similarity scores were calculated

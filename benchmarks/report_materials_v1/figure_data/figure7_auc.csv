@@ -1,0 +1,12 @@
+feature,display_name,positive_n,negative_n,common_n,auc,source
+lcs_similarity,Token LCS,60,30,90,0.4986111111111111,discrimination_summary.csv
+ngram_cosine_similarity,Token n-gram cosine,60,30,90,0.5713888888888888,discrimination_summary.csv
+ast_node_cosine_similarity,AST node cosine,60,30,90,0.49833333333333335,discrimination_summary.csv
+ast_edge_cosine_similarity,AST edge cosine,60,30,90,0.5005555555555555,discrimination_summary.csv
+cfg_node_similarity,CFG node,60,30,90,0.4738888888888889,discrimination_summary.csv
+cfg_edge_similarity,CFG edge,60,30,90,0.3308333333333333,discrimination_summary.csv
+cfg_similarity,CFG combined,60,30,90,0.34944444444444445,discrimination_summary.csv
+def_use_similarity,Def-use,60,30,90,0.6375,discrimination_summary.csv
+liveness_aware_def_use_similarity,Liveness-aware def-use,60,30,90,0.7002777777777778,discrimination_summary.csv
+raw_expression_similarity,Raw expression,60,30,90,0.5955555555555555,discrimination_summary.csv
+constant_aware_expression_similarity,Constant-aware expression,60,30,90,0.6844444444444444,discrimination_summary.csv

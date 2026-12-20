@@ -1,0 +1,15 @@
+COMMAND <python> benchmarks/evaluation_v1/summarize_results.py benchmarks/evaluation_v1/results/formal_20261214T081914Z
+EXIT_STATUS 0
+STDOUT
+{
+  "run_kind": "formal",
+  "pairs": 100,
+  "statuses": {
+    "available": 99,
+    "invalid_input": 1
+  },
+  "failures": 1,
+  "result_directory": "benchmarks/evaluation_v1/results/formal_20261214T081914Z"
+}
+
+STDERR

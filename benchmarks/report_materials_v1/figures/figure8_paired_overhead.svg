@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="630" viewBox="0 0 1160 630">
+<rect width="100%" height="100%" fill="white"/>
+<text x="580.0" y="34" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="bold" fill="#263238">Figure 8 supplementary. Paired overhead ratios versus A</text>
+<line x1="90" y1="475.0" x2="1130" y2="475.0" stroke="#dce2e5"/>
+<text x="78" y="479.0" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="normal" fill="#263238">0.0</text>
+<line x1="90" y1="394.40000000000003" x2="1130" y2="394.40000000000003" stroke="#dce2e5"/>
+<text x="78" y="398.40000000000003" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="normal" fill="#263238">1.1</text>
+<line x1="90" y1="313.80000000000007" x2="1130" y2="313.80000000000007" stroke="#dce2e5"/>
+<text x="78" y="317.80000000000007" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="normal" fill="#263238">2.3</text>
+<line x1="90" y1="233.20000000000002" x2="1130" y2="233.20000000000002" stroke="#dce2e5"/>
+<text x="78" y="237.20000000000002" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="normal" fill="#263238">3.4</text>
+<line x1="90" y1="152.60000000000002" x2="1130" y2="152.60000000000002" stroke="#dce2e5"/>
+<text x="78" y="156.60000000000002" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="normal" fill="#263238">4.6</text>
+<line x1="90" y1="72.0" x2="1130" y2="72.0" stroke="#dce2e5"/>
+<text x="78" y="76.0" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="normal" fill="#263238">5.7</text>
+<line x1="90" y1="72" x2="90" y2="475" stroke="#59666d"/>
+<line x1="90" y1="475" x2="1130" y2="475" stroke="#59666d"/>
+<text x="22" y="273.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="normal" fill="#263238" transform="rotate(-90 22 273.5)">Runtime ratio</text>
+<rect x="186.00" y="152.60" width="32.00" height="322.40" fill="#356A8A"/>
+<text x="202.0" y="148.59999999999997" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="normal" fill="#263238">4.60</text>
+<rect x="220.00" y="160.01" width="32.00" height="314.99" fill="#D08A36"/>
+<text x="236.0" y="156.00691288449588" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="normal" fill="#263238">4.49</text>
+<text x="220.0" y="493" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="normal" fill="#263238" transform="rotate(-25 220.0 493)">B/A full</text>
+<rect x="446.00" y="371.10" width="32.00" height="103.90" fill="#356A8A"/>
+<text x="462.0" y="367.09583066286024" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="normal" fill="#263238">1.48</text>
+<rect x="480.00" y="375.87" width="32.00" height="99.13" fill="#D08A36"/>
+<text x="496.0" y="371.872607066085" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="normal" fill="#263238">1.41</text>
+<text x="480.0" y="493" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="normal" fill="#263238" transform="rotate(-25 480.0 493)">B/A prepared</text>
+<rect x="706.00" y="164.35" width="32.00" height="310.65" fill="#356A8A"/>
+<text x="722.0" y="160.35172018906303" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="normal" fill="#263238">4.43</text>
+<rect x="740.00" y="172.07" width="32.00" height="302.93" fill="#D08A36"/>
+<text x="756.0" y="168.06501356973382" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="normal" fill="#263238">4.32</text>
+<text x="740.0" y="493" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="normal" fill="#263238" transform="rotate(-25 740.0 493)">C/A full</text>
+<rect x="966.00" y="370.57" width="32.00" height="104.43" fill="#356A8A"/>
+<text x="982.0" y="366.5690171670543" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="normal" fill="#263238">1.49</text>
+<rect x="1000.00" y="375.76" width="32.00" height="99.24" fill="#D08A36"/>
+<text x="1016.0" y="371.7596242616734" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="normal" fill="#263238">1.41</text>
+<text x="1000.0" y="493" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="normal" fill="#263238" transform="rotate(-25 1000.0 493)">C/A prepared</text>
+<text x="580.0" y="518" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="normal" fill="#45545b">Ratios are computed pairwise before aggregation; they are not ratios of aggregate medians.</text>
+<rect x="420.0" y="610" width="11" height="11" fill="#356A8A"/>
+<text x="436.0" y="620" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="normal" fill="#263238">Mean paired ratio</text>
+<rect x="573.0" y="610" width="11" height="11" fill="#D08A36"/>
+<text x="589.0" y="620" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="normal" fill="#263238">Median paired ratio</text>
+</svg>

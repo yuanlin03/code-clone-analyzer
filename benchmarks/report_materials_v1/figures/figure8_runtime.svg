@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="590" viewBox="0 0 1160 590">
+<rect width="100%" height="100%" fill="white"/>
+<text x="580.0" y="34" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="bold" fill="#263238">Figure 8. Full and prepared runtime</text>
+<line x1="90" y1="475.0" x2="1130" y2="475.0" stroke="#dce2e5"/>
+<text x="78" y="479.0" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="normal" fill="#263238">0.0</text>
+<line x1="90" y1="394.40000000000003" x2="1130" y2="394.40000000000003" stroke="#dce2e5"/>
+<text x="78" y="398.40000000000003" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="normal" fill="#263238">1.0</text>
+<line x1="90" y1="313.80000000000007" x2="1130" y2="313.80000000000007" stroke="#dce2e5"/>
+<text x="78" y="317.80000000000007" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="normal" fill="#263238">2.0</text>
+<line x1="90" y1="233.20000000000002" x2="1130" y2="233.20000000000002" stroke="#dce2e5"/>
+<text x="78" y="237.20000000000002" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="normal" fill="#263238">3.0</text>
+<line x1="90" y1="152.60000000000002" x2="1130" y2="152.60000000000002" stroke="#dce2e5"/>
+<text x="78" y="156.60000000000002" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="normal" fill="#263238">4.0</text>
+<line x1="90" y1="72.0" x2="1130" y2="72.0" stroke="#dce2e5"/>
+<text x="78" y="76.0" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="normal" fill="#263238">5.0</text>
+<line x1="90" y1="72" x2="90" y2="475" stroke="#59666d"/>
+<line x1="90" y1="475" x2="1130" y2="475" stroke="#59666d"/>
+<text x="22" y="273.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="normal" fill="#263238" transform="rotate(-90 22 273.5)">Median of per-pair medians (ms)</text>
+<rect x="229.33" y="402.07" width="32.00" height="72.93" fill="#356A8A"/>
+<text x="245.33333333333337" y="398.07387951312165" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="normal" fill="#263238">0.90</text>
+<rect x="263.33" y="455.22" width="32.00" height="19.78" fill="#D08A36"/>
+<text x="279.33333333333337" y="451.21852450325764" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="normal" fill="#263238">0.25</text>
+<text x="263.33333333333337" y="497" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="normal" fill="#263238" transform="rotate(0 263.33333333333337 497)">A Legacy</text>
+<rect x="576.00" y="152.60" width="32.00" height="322.40" fill="#356A8A"/>
+<text x="592.0" y="148.60000000000002" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="normal" fill="#263238">4.00</text>
+<rect x="610.00" y="446.31" width="32.00" height="28.69" fill="#D08A36"/>
+<text x="626.0" y="442.306932885636" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="normal" fill="#263238">0.36</text>
+<text x="610.0" y="497" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="normal" fill="#263238" transform="rotate(0 610.0 497)">B Static TOKEN_ONLY</text>
+<rect x="922.67" y="169.53" width="32.00" height="305.47" fill="#356A8A"/>
+<text x="938.6666666666667" y="165.53316027300747" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="normal" fill="#263238">3.79</text>
+<rect x="956.67" y="447.27" width="32.00" height="27.73" fill="#D08A36"/>
+<text x="972.6666666666667" y="443.2656918901342" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="normal" fill="#263238">0.34</text>
+<text x="956.6666666666667" y="497" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="normal" fill="#263238" transform="rotate(0 956.6666666666667 497)">C Static SEMANTIC_ASSISTED</text>
+<text x="580.0" y="518" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="normal" fill="#45545b">99 valid pairs; each per-pair median is based on five measured repetitions.</text>
+<text x="580.0" y="533" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="normal" fill="#45545b">Prepared comparison excludes preparation; medians are not full-analysis cost.</text>
+<rect x="434.0" y="570" width="11" height="11" fill="#356A8A"/>
+<text x="450.0" y="580" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="normal" fill="#263238">Full analysis</text>
+<rect x="559.0" y="570" width="11" height="11" fill="#D08A36"/>
+<text x="575.0" y="580" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="normal" fill="#263238">Prepared comparison</text>
+</svg>

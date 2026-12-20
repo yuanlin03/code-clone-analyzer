@@ -1,0 +1,5 @@
+START_UTC 2026-12-14T08:19:32.428595+00:00
+COMMAND <python> benchmarks/evaluation_v1/run_evaluation.py --formal --output benchmarks/evaluation_v1/results/formal_20261214T081914Z
+{"run_kind": "formal", "pairs": 100, "failures": 1, "output": "./benchmarks/evaluation_v1/results/formal_20261214T081914Z"}
+END_UTC 2026-12-14T08:19:41.145068+00:00
+EXIT_STATUS 0

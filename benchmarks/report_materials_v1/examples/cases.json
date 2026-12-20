@@ -1,0 +1,465 @@
+[
+  {
+    "pair_id": "C02-P01",
+    "relationship": "equivalent_by_construction",
+    "transformation": "Consistent renaming of class, method, parameters, and locals, including loop-local names where present.",
+    "source_a": "examples/C02-P01_A.java",
+    "source_b": "examples/C02-P01_B.java",
+    "legacy": {
+      "token_count_a": 30,
+      "token_count_b": 30,
+      "token_lcs_similarity": 1.0,
+      "token_ngram_cosine_similarity": 1.0,
+      "ast_node_similarity": 1.0,
+      "ast_edge_similarity": 1.0,
+      "local_clone_match_count": 1,
+      "covered_tokens_a": 30,
+      "covered_tokens_b": 30,
+      "token_coverage_a": 1.0,
+      "token_coverage_b": 1.0
+    },
+    "level_a_metrics": {
+      "cfg_node_similarity": 1.0,
+      "cfg_edge_similarity": 1.0,
+      "cfg_similarity": 1.0,
+      "def_use_similarity": 1.0,
+      "liveness_aware_def_use_similarity": 1.0,
+      "raw_expression_similarity": 1.0,
+      "constant_aware_expression_similarity": 1.0
+    },
+    "evidence": {
+      "cfg_similarity": 1.0,
+      "def_use_similarity": 1.0,
+      "liveness_aware_def_use_similarity": 1.0,
+      "raw_expression_similarity": 1.0,
+      "constant_aware_expression_similarity": 1.0
+    }
+  },
+  {
+    "pair_id": "C03-P01",
+    "relationship": "equivalent_by_construction",
+    "transformation": "Reorder independent initialized declarations while preserving the final expression and operand order.",
+    "source_a": "examples/C03-P01_A.java",
+    "source_b": "examples/C03-P01_B.java",
+    "legacy": {
+      "token_count_a": 47,
+      "token_count_b": 47,
+      "token_lcs_similarity": 0.8723404255319149,
+      "token_ngram_cosine_similarity": 0.971830985915493,
+      "ast_node_similarity": 1.0,
+      "ast_edge_similarity": 1.0,
+      "local_clone_match_count": 2,
+      "covered_tokens_a": 31,
+      "covered_tokens_b": 36,
+      "token_coverage_a": 0.6595744680851063,
+      "token_coverage_b": 0.7659574468085106
+    },
+    "level_a_metrics": {
+      "cfg_node_similarity": 1.0,
+      "cfg_edge_similarity": 0.3999999999999999,
+      "cfg_similarity": 0.7,
+      "def_use_similarity": 1.0,
+      "liveness_aware_def_use_similarity": 1.0,
+      "raw_expression_similarity": 1.0,
+      "constant_aware_expression_similarity": 1.0
+    },
+    "evidence": {
+      "cfg_similarity": 0.7,
+      "def_use_similarity": 1.0,
+      "liveness_aware_def_use_similarity": 1.0,
+      "raw_expression_similarity": 1.0,
+      "constant_aware_expression_similarity": 1.0
+    }
+  },
+  {
+    "pair_id": "C06-P07",
+    "relationship": "behaviorally_different",
+    "transformation": "Change a producer expression, returned operand order, or which local/input reaches a use while keeping a similar statement skeleton.",
+    "source_a": "examples/C06-P07_A.java",
+    "source_b": "examples/C06-P07_B.java",
+    "legacy": {
+      "token_count_a": 37,
+      "token_count_b": 37,
+      "token_lcs_similarity": 1.0,
+      "token_ngram_cosine_similarity": 1.0,
+      "ast_node_similarity": 1.0,
+      "ast_edge_similarity": 1.0,
+      "local_clone_match_count": 1,
+      "covered_tokens_a": 37,
+      "covered_tokens_b": 37,
+      "token_coverage_a": 1.0,
+      "token_coverage_b": 1.0
+    },
+    "level_a_metrics": {
+      "cfg_node_similarity": 1.0,
+      "cfg_edge_similarity": 1.0,
+      "cfg_similarity": 1.0,
+      "def_use_similarity": 1.0,
+      "liveness_aware_def_use_similarity": 1.0,
+      "raw_expression_similarity": 1.0,
+      "constant_aware_expression_similarity": 1.0
+    },
+    "evidence": {
+      "cfg_similarity": 1.0,
+      "def_use_similarity": 1.0,
+      "liveness_aware_def_use_similarity": 1.0,
+      "raw_expression_similarity": 1.0,
+      "constant_aware_expression_similarity": 1.0
+    }
+  },
+  {
+    "pair_id": "C04-P01",
+    "relationship": "equivalent_by_construction",
+    "transformation": "Insert unused local computation `a+b`.",
+    "source_a": "examples/C04-P01_A.java",
+    "source_b": "examples/C04-P01_B.java",
+    "legacy": {
+      "token_count_a": 30,
+      "token_count_b": 37,
+      "token_lcs_similarity": 0.8955223880597015,
+      "token_ngram_cosine_similarity": 0.9157370929912602,
+      "ast_node_similarity": 0.9919294291293796,
+      "ast_edge_similarity": 0.9591850389282891,
+      "local_clone_match_count": 1,
+      "covered_tokens_a": 23,
+      "covered_tokens_b": 23,
+      "token_coverage_a": 0.7666666666666667,
+      "token_coverage_b": 0.6216216216216216
+    },
+    "level_a_metrics": {
+      "cfg_node_similarity": 0.8164965809277259,
+      "cfg_edge_similarity": 0.40824829046386296,
+      "cfg_similarity": 0.6123724356957945,
+      "def_use_similarity": 0.8728715609439696,
+      "liveness_aware_def_use_similarity": 1.0,
+      "raw_expression_similarity": 1.0,
+      "constant_aware_expression_similarity": 1.0
+    },
+    "evidence": {
+      "cfg_similarity": 0.6123724356957945,
+      "def_use_similarity": 0.8728715609439696,
+      "liveness_aware_def_use_similarity": 1.0,
+      "raw_expression_similarity": 1.0,
+      "constant_aware_expression_similarity": 1.0,
+      "intended_filtering": [
+        {
+          "filtered": "True",
+          "reason": "",
+          "source_fragment": "int unused = a+b;",
+          "classification": "eligible_pure_dead_filtered"
+        }
+      ]
+    }
+  },
+  {
+    "pair_id": "C09-P01",
+    "relationship": "behaviorally_different",
+    "transformation": "Insert dead local computation `10/a` which may divide or remainder by zero.",
+    "source_a": "examples/C09-P01_A.java",
+    "source_b": "examples/C09-P01_B.java",
+    "legacy": {
+      "token_count_a": 23,
+      "token_count_b": 30,
+      "token_lcs_similarity": 0.8679245283018868,
+      "token_ngram_cosine_similarity": 0.8339503888294594,
+      "ast_node_similarity": 0.9744827594225713,
+      "ast_edge_similarity": 0.9077552576785975,
+      "local_clone_match_count": 1,
+      "covered_tokens_a": 16,
+      "covered_tokens_b": 16,
+      "token_coverage_a": 0.6956521739130435,
+      "token_coverage_b": 0.5333333333333333
+    },
+    "level_a_metrics": {
+      "cfg_node_similarity": 0.7071067811865475,
+      "cfg_edge_similarity": 0.7071067811865475,
+      "cfg_similarity": 0.7071067811865475,
+      "def_use_similarity": 0.8164965809277259,
+      "liveness_aware_def_use_similarity": 0.8164965809277259,
+      "raw_expression_similarity": 1.0,
+      "constant_aware_expression_similarity": 1.0
+    },
+    "evidence": {
+      "cfg_similarity": 0.7071067811865475,
+      "def_use_similarity": 0.8164965809277259,
+      "liveness_aware_def_use_similarity": 0.8164965809277259,
+      "raw_expression_similarity": 1.0,
+      "constant_aware_expression_similarity": 1.0,
+      "intended_filtering": [
+        {
+          "filtered": "False",
+          "reason": "",
+          "source_fragment": "int unused = 10/a;",
+          "classification": "potentially_throwing_retained"
+        }
+      ]
+    }
+  },
+  {
+    "pair_id": "C05-P01",
+    "relationship": "equivalent_by_construction",
+    "transformation": "Rewrite a local or literal-only int expression to its Java int32 constant result.",
+    "source_a": "examples/C05-P01_A.java",
+    "source_b": "examples/C05-P01_B.java",
+    "legacy": {
+      "token_count_a": 28,
+      "token_count_b": 23,
+      "token_lcs_similarity": 0.8627450980392157,
+      "token_ngram_cosine_similarity": 0.759113116282117,
+      "ast_node_similarity": 0.9800056710757815,
+      "ast_edge_similarity": 0.9091921880343058,
+      "local_clone_match_count": 1,
+      "covered_tokens_a": 16,
+      "covered_tokens_b": 16,
+      "token_coverage_a": 0.5714285714285714,
+      "token_coverage_b": 0.6956521739130435
+    },
+    "level_a_metrics": {
+      "cfg_node_similarity": 0.0,
+      "cfg_edge_similarity": 0.0,
+      "cfg_similarity": 0.0,
+      "def_use_similarity": 0.7071067811865475,
+      "liveness_aware_def_use_similarity": 0.7071067811865475,
+      "raw_expression_similarity": 0.0,
+      "constant_aware_expression_similarity": 1.0
+    },
+    "evidence": {
+      "cfg_similarity": 0.0,
+      "def_use_similarity": 0.7071067811865475,
+      "liveness_aware_def_use_similarity": 0.7071067811865475,
+      "raw_expression_similarity": 0.0,
+      "constant_aware_expression_similarity": 1.0
+    }
+  },
+  {
+    "pair_id": "C07-P01",
+    "relationship": "equivalent_by_construction",
+    "transformation": "Change supported branch structure/predicate spelling or rewrite a bounded while loop as a basic for loop.",
+    "source_a": "examples/C07-P01_A.java",
+    "source_b": "examples/C07-P01_B.java",
+    "legacy": {
+      "token_count_a": 30,
+      "token_count_b": 30,
+      "token_lcs_similarity": 0.9333333333333333,
+      "token_ngram_cosine_similarity": 0.8823529411764706,
+      "ast_node_similarity": 0.9891304347826089,
+      "ast_edge_similarity": 0.9777777777777776,
+      "local_clone_match_count": 1,
+      "covered_tokens_a": 19,
+      "covered_tokens_b": 19,
+      "token_coverage_a": 0.6333333333333333,
+      "token_coverage_b": 0.6333333333333333
+    },
+    "level_a_metrics": {
+      "cfg_node_similarity": 0.6666666666666667,
+      "cfg_edge_similarity": 0.5,
+      "cfg_similarity": 0.5833333333333334,
+      "def_use_similarity": 0.4999999999999999,
+      "liveness_aware_def_use_similarity": 0.4999999999999999,
+      "raw_expression_similarity": 0.6666666666666667,
+      "constant_aware_expression_similarity": 0.6666666666666667
+    },
+    "evidence": {
+      "cfg_similarity": 0.5833333333333334,
+      "def_use_similarity": 0.4999999999999999,
+      "liveness_aware_def_use_similarity": 0.4999999999999999,
+      "raw_expression_similarity": 0.6666666666666667,
+      "constant_aware_expression_similarity": 0.6666666666666667
+    }
+  },
+  {
+    "pair_id": "C10-P03",
+    "relationship": "unspecified",
+    "transformation": "Exercise unsupported syntax, supported-vs-unsupported status, valid empty evidence, or intentional parse failure.",
+    "source_a": "examples/C10-P03_A.java",
+    "source_b": "examples/C10-P03_B.java",
+    "legacy": {
+      "token_count_a": 37,
+      "token_count_b": 34,
+      "token_lcs_similarity": 0.9577464788732394,
+      "token_ngram_cosine_similarity": 0.9349469900084573,
+      "ast_node_similarity": 0.9929369333777898,
+      "ast_edge_similarity": 0.9694893700057865,
+      "local_clone_match_count": 1,
+      "covered_tokens_a": 31,
+      "covered_tokens_b": 31,
+      "token_coverage_a": 0.8378378378378378,
+      "token_coverage_b": 0.9117647058823529
+    },
+    "level_a_metrics": {},
+    "evidence": {
+      "selected_non_target": {
+        "B": [
+          {
+            "method_a": {
+              "index": 0,
+              "signature": "helper(int)->int"
+            },
+            "method_b": {
+              "index": 0,
+              "signature": "helper(int)->int"
+            },
+            "token_score": 1.0,
+            "admission_reason": "token_threshold",
+            "corresponds_to_design_pair": false,
+            "fallback_eligible": null,
+            "fallback_evidence": null,
+            "semantic_metrics": {
+              "cfg_node_similarity": {
+                "score": 1.0,
+                "status": "available",
+                "reason": null,
+                "available": true
+              },
+              "cfg_edge_similarity": {
+                "score": 1.0,
+                "status": "available",
+                "reason": null,
+                "available": true
+              },
+              "cfg_similarity": {
+                "score": 1.0,
+                "status": "available",
+                "reason": null,
+                "available": true
+              },
+              "def_use_similarity": {
+                "score": 1.0,
+                "status": "available",
+                "reason": null,
+                "available": true
+              },
+              "liveness_aware_def_use_similarity": {
+                "score": 1.0,
+                "status": "available",
+                "reason": null,
+                "available": true
+              },
+              "raw_expression_similarity": {
+                "score": 1.0,
+                "status": "available",
+                "reason": null,
+                "available": true
+              },
+              "constant_aware_expression_similarity": {
+                "score": 1.0,
+                "status": "available",
+                "reason": null,
+                "available": true
+              }
+            }
+          }
+        ],
+        "C": [
+          {
+            "method_a": {
+              "index": 0,
+              "signature": "helper(int)->int"
+            },
+            "method_b": {
+              "index": 0,
+              "signature": "helper(int)->int"
+            },
+            "token_score": 1.0,
+            "admission_reason": "token_threshold",
+            "corresponds_to_design_pair": false,
+            "fallback_eligible": null,
+            "fallback_evidence": null,
+            "semantic_metrics": {
+              "cfg_node_similarity": {
+                "score": 1.0,
+                "status": "available",
+                "reason": null,
+                "available": true
+              },
+              "cfg_edge_similarity": {
+                "score": 1.0,
+                "status": "available",
+                "reason": null,
+                "available": true
+              },
+              "cfg_similarity": {
+                "score": 1.0,
+                "status": "available",
+                "reason": null,
+                "available": true
+              },
+              "def_use_similarity": {
+                "score": 1.0,
+                "status": "available",
+                "reason": null,
+                "available": true
+              },
+              "liveness_aware_def_use_similarity": {
+                "score": 1.0,
+                "status": "available",
+                "reason": null,
+                "available": true
+              },
+              "raw_expression_similarity": {
+                "score": 1.0,
+                "status": "available",
+                "reason": null,
+                "available": true
+              },
+              "constant_aware_expression_similarity": {
+                "score": 1.0,
+                "status": "available",
+                "reason": null,
+                "available": true
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "pair_id": "C10-P09",
+    "relationship": "not_applicable",
+    "transformation": "Exercise unsupported syntax, supported-vs-unsupported status, valid empty evidence, or intentional parse failure.",
+    "source_a": "examples/C10-P09_A.java",
+    "source_b": "examples/C10-P09_B.java",
+    "legacy": {},
+    "level_a_metrics": {},
+    "evidence": {
+      "invalid_status": "invalid_input"
+    }
+  },
+  {
+    "pair_id": "C08-P07",
+    "relationship": "behaviorally_different",
+    "transformation": "Change a behaviorally meaningful numeric constant while retaining a similar expression/control skeleton.",
+    "source_a": "examples/C08-P07_A.java",
+    "source_b": "examples/C08-P07_B.java",
+    "legacy": {
+      "token_count_a": 30,
+      "token_count_b": 30,
+      "token_lcs_similarity": 0.9666666666666667,
+      "token_ngram_cosine_similarity": 0.9166666666666666,
+      "ast_node_similarity": 1.0,
+      "ast_edge_similarity": 1.0,
+      "local_clone_match_count": 1,
+      "covered_tokens_a": 21,
+      "covered_tokens_b": 21,
+      "token_coverage_a": 0.7,
+      "token_coverage_b": 0.7
+    },
+    "level_a_metrics": {
+      "cfg_node_similarity": 1.0,
+      "cfg_edge_similarity": 1.0,
+      "cfg_similarity": 1.0,
+      "def_use_similarity": 1.0,
+      "liveness_aware_def_use_similarity": 1.0,
+      "raw_expression_similarity": 1.0,
+      "constant_aware_expression_similarity": 1.0
+    },
+    "evidence": {
+      "cfg_similarity": 1.0,
+      "def_use_similarity": 1.0,
+      "liveness_aware_def_use_similarity": 1.0,
+      "raw_expression_similarity": 1.0,
+      "constant_aware_expression_similarity": 1.0
+    }
+  }
+]

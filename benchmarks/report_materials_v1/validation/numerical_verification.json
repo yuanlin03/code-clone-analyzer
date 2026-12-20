@@ -1,0 +1,65 @@
+[
+  {
+    "check": "formal result checksums",
+    "entries": 33,
+    "passed": true
+  },
+  {
+    "check": "source manifest hash",
+    "passed": true
+  },
+  {
+    "check": "C04 paired mean delta",
+    "actual": 0.12028297969182865,
+    "expected": 0.12028297969182865,
+    "passed": true
+  },
+  {
+    "check": "C09 paired mean delta",
+    "actual": 0.0,
+    "expected": 0,
+    "passed": true
+  },
+  {
+    "check": "C05 paired mean delta",
+    "actual": 1.0,
+    "expected": 1,
+    "passed": true
+  },
+  {
+    "check": "C08 paired mean delta",
+    "actual": 0.0,
+    "expected": 0,
+    "passed": true
+  },
+  {
+    "check": "E6 recall improvement",
+    "actual": 0.101010101010101,
+    "expected": 0.10101010101010101,
+    "passed": true
+  },
+  {
+    "check": "E7 live-DU AUC gain",
+    "actual": 0.06277777777777782,
+    "expected": 0.0627777777777778,
+    "passed": true
+  },
+  {
+    "check": "E7 constant-aware expression AUC gain",
+    "actual": 0.0888888888888889,
+    "expected": 0.0888888888888889,
+    "passed": true
+  },
+  {
+    "check": "E8 B/A paired median full ratio",
+    "actual": 4.491040931857258,
+    "expected": 4.491040931857258,
+    "passed": true
+  },
+  {
+    "check": "E8 C/A paired median full ratio",
+    "actual": 4.319121528057763,
+    "expected": 4.319121528057763,
+    "passed": true
+  }
+]
